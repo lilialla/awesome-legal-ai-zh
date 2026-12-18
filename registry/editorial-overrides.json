@@ -491,7 +491,7 @@
         ]
       },
       "data_path": "mixed",
-      "recommendation": "alternative",
+      "recommendation": "retired",
       "selection_reason": "提供破产业务节点与模板交付的一体化方法，补充通用案件工作台缺少的垂直流程。",
       "cautions": [
         "代码与文档 LICENSE 为 MIT，GitHub 识别 NOASSERTION；随仓第三方官方模板和指引不在 MIT 覆盖范围。",
@@ -741,7 +741,7 @@
         ]
       },
       "data_path": "mixed",
-      "recommendation": "alternative",
+      "recommendation": "retired",
       "selection_reason": "相对通用域外法研究方法，提供加拿大劳动法的官方文本直连、中文术语映射和可运行 MCP，作为专项关键备选。",
       "cautions": [
         "只覆盖 BC 省劳动法与加拿大联邦劳动法，不含其他省份、EI 或 CPP；不替代加拿大律师意见。",
@@ -1025,7 +1025,7 @@
       ],
       "legacy_category": "labor-family-personal",
       "scope": "core",
-      "recommendation": "indexed",
+      "recommendation": "retired",
       "relationships": []
     },
     "amphibi-ch/acnlb": {
@@ -1433,6 +1433,1112 @@
       "scope": "core",
       "recommendation": "indexed",
       "relationships": []
+    },
+    "lj105183000/ContractGuard": {
+      "primary_capability": "contracts",
+      "capabilities": [
+        "contracts"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "可选模型 API、本机 OCR"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "提取中文采购合同条款，逐项展示风险依据并允许人工决定是否采纳",
+      "cautions": [
+        "仓库许可文件标注 MIT。历史评测中模型建议误报较多，勿自动改约。合同快照保存在本机，使用云模型前须审查发送范围"
+      ],
+      "selection_reason": "提取中文采购合同条款，逐项展示风险依据并允许人工决定是否采纳。"
+    },
+    "liu-zongjin/apex-legal-os": {
+      "primary_capability": "law-firm-operations",
+      "capabilities": [
+        "law-firm-operations",
+        "legal-documents",
+        "starter-suites"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "可选模型、飞书和法院系统"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "按案件管理文书、期限和办理记录，可接入办公及法院系统",
+      "cautions": [
+        "开启外部集成后案情可能出站，法院操作应逐项核准"
+      ],
+      "selection_reason": "按案件管理文书、期限和办理记录，可接入办公及法院系统。"
+    },
+    "Youchu-lawhub/commercial-arbitration-suite": {
+      "primary_capability": "cross-border-arbitration",
+      "capabilities": [
+        "cross-border-arbitration",
+        "litigation"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "从仲裁条款、管辖异议、举证和庭审延伸至裁决后救济及跨境执行",
+      "cautions": [
+        "CC BY-NC 4.0 另附收费办案和组织内部使用授权，对外商业化须另获许可。逐案核对仲裁规则版本及原文"
+      ],
+      "selection_reason": "从仲裁条款、管辖异议、举证和庭审延伸至裁决后救济及跨境执行。"
+    },
+    "AlexDou-Y/employment-terms-probation-verification": {
+      "primary_capability": "cross-border-arbitration",
+      "capabilities": [
+        "cross-border-arbitration",
+        "labor-family"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "account_required",
+        "services": [
+          "Codex 或模型 API"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "按用工地核查固定期限、续签转换、试用期与解除条件，保留来源路径",
+      "cautions": [
+        "查询可能发给模型服务商，需复核当地规则与生效日期"
+      ],
+      "selection_reason": "按用工地核查固定期限、续签转换、试用期与解除条件，保留来源路径。"
+    },
+    "DerpZhenjun/LabourLawyer": {
+      "primary_capability": "labor-family",
+      "capabilities": [
+        "labor-family",
+        "litigation",
+        "legal-documents"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "ready",
+        "services": [
+          "可选模型服务"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "按地区生成劳动仲裁申请书、证据清单并提示当地办理材料",
+      "cautions": [
+        "各地指南与可生成文书的覆盖范围不同，提交前核对当地要求"
+      ],
+      "selection_reason": "按地区生成劳动仲裁申请书、证据清单并提示当地办理材料。"
+    },
+    "xujian519/sati": {
+      "primary_capability": "ip-competition",
+      "capabilities": [
+        "ip-competition"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "模型及专利检索服务"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "对照权利要求逐项整理检索结果，辅助专利起草、侵权、无效和自由实施分析",
+      "cautions": [
+        "知识库与检索源须另核，未公开技术资料接入外部服务前须获授权。许可见 AGPL-3.0 及上游说明"
+      ],
+      "selection_reason": "对照权利要求逐项整理检索结果，辅助专利起草、侵权、无效和自由实施分析。"
+    },
+    "whatcccup/cece_legal_skills": {
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance",
+        "contracts"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "ready",
+        "services": []
+      },
+      "data_path": "local",
+      "summary": "离线识别合同敏感字段，替换后可按映射表恢复原文",
+      "cautions": [
+        "明文映射表含原始信息，应分开保管。识别结果须逐项检查"
+      ],
+      "selection_reason": "离线识别合同敏感字段，替换后可按映射表恢复原文。"
+    },
+    "beerbottle90/arthurlegal-mcp": {
+      "primary_capability": "cross-border-arbitration",
+      "capabilities": [
+        "cross-border-arbitration",
+        "legal-research"
+      ],
+      "setup": {
+        "mode": "config",
+        "difficulty": "technical",
+        "services": [
+          "托管 MCP、各法域数据源"
+        ]
+      },
+      "data_path": "external_api",
+      "summary": "通过统一接口检索法国、德国、美国等法域及欧洲人权法院的资料",
+      "cautions": [
+        "不同入口可用工具不同，查询会传至外部服务，须核对来源及使用条件"
+      ],
+      "selection_reason": "通过统一接口检索法国、德国、美国等法域及欧洲人权法院的资料。"
+    },
+    "QAyong/XTLaw": {
+      "primary_capability": "starter-suites",
+      "capabilities": [
+        "starter-suites",
+        "legal-documents",
+        "legal-research"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "account_required",
+        "services": [
+          "自选模型、可选北大法宝等 MCP"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "并排处理法律检索、对话与 Office 文档，可配置只读检索工具",
+      "cautions": [
+        "模型和检索平台可能收到材料，部分连接需要单独账号及额度"
+      ],
+      "selection_reason": "并排处理法律检索、对话与 Office 文档，可配置只读检索工具。"
+    },
+    "pansong-law/hengzhang-open": {
+      "primary_capability": "law-firm-operations",
+      "capabilities": [
+        "law-firm-operations"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "ready",
+        "services": [
+          "macOS、可选模型 API"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "本机跟踪案件、律师费、开票到账和顾问续签，可导入导出台账",
+      "cautions": [
+        "MIT 附 Commons Clause，限制转售及主要依托本软件收费。启用模型提取时合同文本可能外发"
+      ],
+      "selection_reason": "本机跟踪案件、律师费、开票到账和顾问续签，可导入导出台账。"
+    },
+    "wusuozhang/civil-claim-basis-review": {
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主、Python"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "将事实、请求权、抗辩和证据逐项关联，用脚本检查分析报告有无漏项",
+      "cautions": [
+        "结构校验通过仍需回查事实原件和法源"
+      ],
+      "selection_reason": "将事实、请求权、抗辩和证据逐项关联，用脚本检查分析报告有无漏项。"
+    },
+    "l252916991-cyber/law-review-local": {
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation",
+        "legal-research"
+      ],
+      "setup": {
+        "mode": "self_host",
+        "difficulty": "technical",
+        "services": [
+          "自建服务、数据库及自选模型"
+        ]
+      },
+      "data_path": "self_hosted",
+      "summary": "按页检索卷宗并回到原文，保留证据审批、利益冲突检查和审计记录",
+      "cautions": [
+        "需自行配置语料、访问隔离和模型，接入外部模型前核对材料范围"
+      ],
+      "selection_reason": "按页检索卷宗并回到原文，保留证据审批、利益冲突检查和审计记录。"
+    },
+    "kennywu411-dev/laborcheck": {
+      "primary_capability": "labor-family",
+      "capabilities": [
+        "labor-family",
+        "contracts"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python"
+        ]
+      },
+      "data_path": "local",
+      "summary": "用规则核对录用条件、劳动合同和薪酬计算，附模型评测题集",
+      "cautions": [
+        "地方参数按地区和年度维护，复算前核对适用城市及期间"
+      ],
+      "selection_reason": "用规则核对录用条件、劳动合同和薪酬计算，附模型评测题集。"
+    },
+    "yizhi-shi/loan_recovery_skills": {
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主、Python"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "梳理借贷证据、时效、管辖、保全与执行，按利率表辅助计算利息",
+      "cautions": [
+        "核对实际交付和还款记录，更新 LPR 表后再复算"
+      ],
+      "selection_reason": "梳理借贷证据、时效、管辖、保全与执行，按利率表辅助计算利息。"
+    },
+    "kennywu411-dev/contract-review-agent": {
+      "primary_capability": "contracts",
+      "capabilities": [
+        "contracts"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "account_required",
+        "services": [
+          "模型 API、本地检索模型"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "将采购条款与法源、示范文本逐项对照，用公式估算潜在损失",
+      "cautions": [
+        "全文可能发给模型且本机保留运行记录，限获授权环境。误报和金额假设须人工复核"
+      ],
+      "selection_reason": "将采购条款与法源、示范文本逐项对照，用公式估算潜在损失。"
+    },
+    "SinHom/trademark-review": {
+      "primary_capability": "ip-competition",
+      "capabilities": [
+        "ip-competition"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "可选在先商标数据源"
+        ]
+      },
+      "data_path": "local",
+      "summary": "按文字、地名、类别和通用名称筛查禁用标志与显著性问题",
+      "cautions": [
+        "仓库许可文件标注 MIT。未接数据源时未做在先近似检索，估算值不能作为注册成功率"
+      ],
+      "selection_reason": "按文字、地名、类别和通用名称筛查禁用标志与显著性问题。"
+    },
+    "XJHwxjb/lawyer-svg-kit": {
+      "primary_capability": "adjacent-resources",
+      "capabilities": [
+        "adjacent-resources"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "本地渲染工具"
+        ]
+      },
+      "data_path": "local",
+      "summary": "用法律人物、图标和动作素材制作横竖屏普法视频",
+      "cautions": [
+        "实拍素材须核对肖像和使用授权，输出前检查遮挡和字幕位置"
+      ],
+      "selection_reason": "用法律人物、图标和动作素材制作横竖屏普法视频。"
+    },
+    "wheelcog778/legal-defense-multi-agent": {
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "自动流程依赖 Hermes"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "分工核查处罚依据、不利类案和规范冲突，组织申辩、复议及诉讼理由",
+      "cautions": [
+        "手册可单独使用，自动生成的引用仍需逐条回查"
+      ],
+      "selection_reason": "分工核查处罚依据、不利类案和规范冲突，组织申辩、复议及诉讼理由。"
+    },
+    "toprakkara/open-surgeon": {
+      "primary_capability": "datasets-models",
+      "capabilities": [
+        "datasets-models",
+        "contracts"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "本地模型推理环境"
+        ]
+      },
+      "data_path": "local",
+      "summary": "用英文合同修改样本评测一次修订是否超出必要范围",
+      "cautions": [
+        "代码 MIT，衍生数据 CC BY 4.0。英文标注结果不能外推至中文合同，27B 模型对硬件要求高"
+      ],
+      "selection_reason": "用英文合同修改样本评测一次修订是否超出必要范围。"
+    },
+    "The-Data-Galaxy/translate-legal-contracts": {
+      "primary_capability": "cross-border-arbitration",
+      "capabilities": [
+        "cross-border-arbitration",
+        "contracts",
+        "legal-documents"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主、DOCX 渲染工具"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "逐条生成中英对照 Word 文件，检查编号、表格和页码域是否保留",
+      "cautions": [
+        "自 v0.1.2 起代码 Apache-2.0，文档和技能等 CC BY 4.0。译文效力与交叉引用须逐项核对"
+      ],
+      "selection_reason": "逐条生成中英对照 Word 文件，检查编号、表格和页码域是否保留。"
+    },
+    "mazihua-lgtm/wenlv": {
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation",
+        "legal-research"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python、国家法律法规数据库"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "按请求要件追问事实、估算时效，并联网复核引用条文",
+      "cautions": [
+        "仅覆盖部分请求类型，起算日由用户提供，法源无法获取时应转人工"
+      ],
+      "selection_reason": "按请求要件追问事实、估算时效，并联网复核引用条文。"
+    },
+    "137330246/legal-tender-radar": {
+      "primary_capability": "law-firm-operations",
+      "capabilities": [
+        "law-firm-operations"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "公开招标平台、可选推送渠道"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "按省筛选法律服务招标公告，记录翻页失败与检索遗漏",
+      "cautions": [
+        "各省覆盖不齐。初审有一项 macOS 启动测试失败，重要项目须回查采购平台"
+      ],
+      "selection_reason": "按省筛选法律服务招标公告，记录翻页失败与检索遗漏。"
+    },
+    "lexifina/china-law": {
+      "primary_capability": "legal-research",
+      "capabilities": [
+        "legal-research",
+        "datasets-models"
+      ],
+      "setup": {
+        "mode": "reference",
+        "difficulty": "reference",
+        "services": [
+          "Git"
+        ]
+      },
+      "data_path": "local",
+      "summary": "按生效日组织法规条文与修订记录，便于比较历史版本",
+      "cautions": [
+        "作者说明采集已于 2026 年 11 月 21 日暂停。自有结构和工具按 CC0 提供，法规覆盖及来源另查"
+      ],
+      "selection_reason": "按生效日组织法规条文与修订记录，便于比较历史版本。"
+    },
+    "wasabihu/vericorpus": {
+      "primary_capability": "datasets-models",
+      "capabilities": [
+        "datasets-models",
+        "legal-research"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python、可选 PyMuPDF"
+        ]
+      },
+      "data_path": "local",
+      "summary": "记录语料来源和许可，重建 PDF 表格并评测中英双语检索",
+      "cautions": [
+        "可选 PyMuPDF 另受 AGPL 约束，公开样本结果不能代表真实案卷表现"
+      ],
+      "selection_reason": "记录语料来源和许可，重建 PDF 表格并评测中英双语检索。"
+    },
+    "MasterBenC/commercial-lawyer-julie": {
+      "primary_capability": "starter-suites",
+      "capabilities": [
+        "starter-suites",
+        "contracts"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主、可选本地知识库"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "为小型经营团队梳理报价、履约变更、验收、开票与收款证据",
+      "cautions": [
+        "内部知识库资料须与有效法源区分，挂载前限定可读目录"
+      ],
+      "selection_reason": "为小型经营团队梳理报价、履约变更、验收、开票与收款证据。"
+    },
+    "fangwenhe/china-trademark-toolkit": {
+      "primary_capability": "ip-competition",
+      "capabilities": [
+        "ip-competition",
+        "cross-border-arbitration"
+      ],
+      "setup": {
+        "mode": "reference",
+        "difficulty": "ready",
+        "services": [
+          "浏览器"
+        ]
+      },
+      "data_path": "local",
+      "summary": "为境外申请人提供中英类别表、申请材料模板及费用试算",
+      "cautions": [
+        "代码 MIT，文字与数据 CC BY 4.0。申请时核查当期收费和代理要求"
+      ],
+      "selection_reason": "为境外申请人提供中英类别表、申请材料模板及费用试算。"
+    },
+    "AIExcel1949/excel1949-cn-legal-skills": {
+      "primary_capability": "starter-suites",
+      "capabilities": [
+        "starter-suites",
+        "contracts",
+        "litigation",
+        "data-compliance"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "Claude Code、Codex 等宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "按角色分派合同、诉讼、尽调与合规任务，提供期限计算和终检模块",
+      "cautions": [
+        "部分模块做过工程测试，模板和法律口径仍须逐项核验"
+      ],
+      "selection_reason": "按角色分派合同、诉讼、尽调与合规任务，提供期限计算和终检模块。"
+    },
+    "qwertyzhu/cn-lawyer-ai-toolbox": {
+      "primary_capability": "starter-suites",
+      "capabilities": [
+        "starter-suites",
+        "legal-documents",
+        "litigation",
+        "legal-research"
+      ],
+      "setup": {
+        "mode": "reference",
+        "difficulty": "ready",
+        "services": [
+          "浏览器、可选模型 API"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "将诉辩示范文本、费用计算、离线法规、脱敏和证据 PDF 工具集中到浏览器",
+      "cautions": [
+        "离线法源须检查版本，使用自带密钥调用模型时内容可出站"
+      ],
+      "selection_reason": "将诉辩示范文本、费用计算、离线法规、脱敏和证据 PDF 工具集中到浏览器。"
+    },
+    "ly15056076670/legal-voice-studio": {
+      "primary_capability": "legal-documents",
+      "capabilities": [
+        "legal-documents"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "Python、兼容的 Agent 宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "从审定稿归纳团队行文习惯，分团队导出可复用写作规则",
+      "cautions": [
+        "先对样稿脱敏，再检查导出内容有无残留案情"
+      ],
+      "selection_reason": "从审定稿归纳团队行文习惯，分团队导出可复用写作规则。"
+    },
+    "windstudio/arbibuddy": {
+      "primary_capability": "labor-family",
+      "capabilities": [
+        "labor-family",
+        "litigation",
+        "legal-documents"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "Codex、Claude Code 等宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "按劳动者主张组织事实与证据，辅助测算金额并生成仲裁文书",
+      "cautions": [
+        "安装分支与源码版本须对应，地方标准和工资基数须另核"
+      ],
+      "selection_reason": "按劳动者主张组织事实与证据，辅助测算金额并生成仲裁文书。"
+    },
+    "AI-WorkDeck/aiworkdeck": {
+      "primary_capability": "legal-documents",
+      "capabilities": [
+        "legal-documents",
+        "litigation",
+        "law-firm-operations"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "可选模型、插件及协作服务"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "按事项管理案卷、Word 原生修订、证据位置和版本协作",
+      "cautions": [
+        "同步、遥测及第三方插件的数据范围须逐项核对，云端模型可能接触客户文件"
+      ],
+      "selection_reason": "按事项管理案卷、Word 原生修订、证据位置和版本协作。"
+    },
+    "yuluo554/clauseproof": {
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python"
+        ]
+      },
+      "data_path": "local",
+      "summary": "用可回溯的规则检查合规条件，支持医疗广告等专项筛查",
+      "cautions": [
+        "仓库许可文件标注 MIT。各模块入口和发行版本不同，须核对启用的规则与法源日期"
+      ],
+      "selection_reason": "用可回溯的规则检查合规条件，支持医疗广告等专项筛查。"
+    },
+    "BeiAnBang/anxiaobei": {
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "本地命令行、可选 Agent 宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "区分算法备案、生成式 AI 备案与登记，整理材料并检查缺件",
+      "cautions": [
+        "代码 Apache-2.0，规则、文档、模板和示例 CC BY-SA 4.0。提交前按属地要求核对"
+      ],
+      "selection_reason": "区分算法备案、生成式 AI 备案与登记，整理材料并检查缺件。"
+    },
+    "giao-123-sun/treelaw-guides": {
+      "primary_capability": "legal-research",
+      "capabilities": [
+        "legal-research"
+      ],
+      "setup": {
+        "mode": "reference",
+        "difficulty": "reference",
+        "services": [
+          "浏览器"
+        ]
+      },
+      "data_path": "local",
+      "summary": "按来源页、文件状态和附件定位法律指引、案例与官方文件",
+      "cautions": [
+        "Apache-2.0 适用于代码和元数据，附件权利另核。引用前回看发布机关原文"
+      ],
+      "selection_reason": "按来源页、文件状态和附件定位法律指引、案例与官方文件。"
+    },
+    "aliceyzy101369-maker/legal-redact": {
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance",
+        "legal-documents"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "系统 OCR"
+        ]
+      },
+      "data_path": "local",
+      "summary": "本地处理 Word、PDF、图片和文本，按映射表还原敏感信息",
+      "cautions": [
+        "映射表含明文，须与脱敏件分开保存。扫描页需复查漏识别"
+      ],
+      "selection_reason": "本地处理 Word、PDF、图片和文本，按映射表还原敏感信息。"
+    },
+    "guoy0701/cpsc-efile-cn": {
+      "primary_capability": "cross-border-arbitration",
+      "capabilities": [
+        "cross-border-arbitration"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python"
+        ]
+      },
+      "data_path": "local",
+      "summary": "将中国工厂产品资料转为美国 CPSC 申报 CSV，逐格检查代码、日期和字段长度",
+      "cautions": [
+        "转换不包含提交，须核对当期模板及产品证书原件"
+      ],
+      "selection_reason": "将中国工厂产品资料转为美国 CPSC 申报 CSV，逐格检查代码、日期和字段长度。"
+    },
+    "RHGoodway/legal-proofread": {
+      "primary_capability": "legal-documents",
+      "capabilities": [
+        "legal-documents",
+        "cross-border-arbitration"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "account_required",
+        "services": [
+          "付费 Claude Code Workflow、可选 Windows Word"
+        ]
+      },
+      "data_path": "external_api",
+      "summary": "检查英文法律文书全文并定位问题，可在 Windows Word 中生成批注和修订",
+      "cautions": [
+        "正文会发往 Claude，使用前须确认授权和费用"
+      ],
+      "selection_reason": "检查英文法律文书全文并定位问题，可在 Windows Word 中生成批注和修订。"
+    },
+    "Bigchaozi/ClaimFlow-Agent": {
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation",
+        "legal-documents"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主、Word 生成工具"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "按原告诉请核对民事立案材料、复算金额并生成起诉状和附件",
+      "cautions": [
+        "动态标准须联网复核，提交前逐项核对当地立案要求及证据原件"
+      ],
+      "selection_reason": "按原告诉请核对民事立案材料、复算金额并生成起诉状和附件。"
+    },
+    "panzehui-gh/short-drama-ip-guard": {
+      "primary_capability": "ip-competition",
+      "capabilities": [
+        "ip-competition",
+        "cross-border-arbitration"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "从改编来源到人物肖像、声音和音乐，按发布环节核对授权范围",
+      "cautions": [
+        "需回看原授权文件，并逐一核对发行地规则和平台条款"
+      ],
+      "selection_reason": "从改编来源到人物肖像、声音和音乐，按发布环节核对授权范围。"
+    },
+    "liuhange789/dsh-employment-ledger": {
+      "primary_capability": "labor-family",
+      "capabilities": [
+        "labor-family",
+        "litigation"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Node.js、DeepSeek Harness 插件"
+        ]
+      },
+      "data_path": "local",
+      "summary": "按员工汇总合同、考勤、工资和社保记录，导出带原始页码或行号的证据包",
+      "cautions": [
+        "导出件含员工个人信息，须控制访问并抽查同名归并和缺页"
+      ],
+      "selection_reason": "按员工汇总合同、考勤、工资和社保记录，导出带原始页码或行号的证据包。"
+    },
+    "liujunchao-nju/cn-legal-citation": {
+      "primary_capability": "legal-documents",
+      "capabilities": [
+        "legal-documents",
+        "legal-research"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python 或浏览器"
+        ]
+      },
+      "data_path": "local",
+      "summary": "按可配置的体例生成、检查和转换中文法学脚注",
+      "cautions": [
+        "格式检查不验证文献真实性及引文页码"
+      ],
+      "selection_reason": "按可配置的体例生成、检查和转换中文法学脚注。"
+    },
+    "liujunchao-nju/legal-writing-samples": {
+      "primary_capability": "legal-documents",
+      "capabilities": [
+        "legal-documents"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python 或浏览器"
+        ]
+      },
+      "data_path": "local",
+      "summary": "按文种和诉讼立场装配文书大纲，检查要素和条号引用",
+      "cautions": [
+        "示例依据公开案例或脱敏材料改写，使用前须替换案情并回查条文"
+      ],
+      "selection_reason": "按文种和诉讼立场装配文书大纲，检查要素和条号引用。"
+    },
+    "liujunchao-nju/gutachten-cn": {
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python、可选 MCP"
+        ]
+      },
+      "data_path": "local",
+      "summary": "按民事请求权、刑法及行政行为审查体系生成分析大纲并自检结构",
+      "cautions": [
+        "结构完整仍可能遗漏事实争议和反方理由"
+      ],
+      "selection_reason": "按民事请求权、刑法及行政行为审查体系生成分析大纲并自检结构。"
+    },
+    "tanchangde/quarto-lawsuit-typst": {
+      "primary_capability": "legal-documents",
+      "capabilities": [
+        "legal-documents",
+        "litigation"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Quarto、Typst"
+        ]
+      },
+      "data_path": "local",
+      "summary": "用统一的格式扩展将中国民事诉讼文书排成 PDF",
+      "cautions": [
+        "依赖本机字体和渲染工具，递交前检查签章位置及分页"
+      ],
+      "selection_reason": "用统一的格式扩展将中国民事诉讼文书排成 PDF。"
+    },
+    "Terry0918/enforcement-lawyer-advisory-suite": {
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "按申请执行人和被执行人区分财产调查、控制处置、终本恢复与应对措施",
+      "cautions": [
+        "调查线索须通过合法渠道核实，执行状态及期限以个案材料为准"
+      ],
+      "selection_reason": "按申请执行人和被执行人区分财产调查、控制处置、终本恢复与应对措施。"
+    },
+    "qwertyzhu/civil-code-handbook-open": {
+      "primary_capability": "legal-research",
+      "capabilities": [
+        "legal-research",
+        "litigation"
+      ],
+      "setup": {
+        "mode": "reference",
+        "difficulty": "ready",
+        "services": [
+          "浏览器、可选 Docker"
+        ]
+      },
+      "data_path": "local",
+      "summary": "离线查阅民法典及配套文件，比较版本并辅助计算期间和利息",
+      "cautions": [
+        "优先使用单文件版或仅本机可访问的容器，直接启动服务可能监听所有网卡且允许空令牌"
+      ],
+      "selection_reason": "离线查阅民法典及配套文件，比较版本并辅助计算期间和利息。"
+    },
+    "guoy0701/aml-list-screen": {
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python、联合国公开名单"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "下载并比较联合国名单，在本机比对客户资料和交易记录，导出复核表",
+      "cautions": [
+        "其他适用名单须另行补齐，姓名相似时应核对身份信息"
+      ],
+      "selection_reason": "下载并比较联合国名单，在本机比对客户资料和交易记录，导出复核表。"
+    },
+    "guoy0701/gold-aml-ledger": {
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python"
+        ]
+      },
+      "data_path": "local",
+      "summary": "离线汇总黄金回收现金交易，检查报送日期、留存期限和名单线索",
+      "cautions": [
+        "工作日历要按年度更新，规则命中须结合原始交易记录复核"
+      ],
+      "selection_reason": "离线汇总黄金回收现金交易，检查报送日期、留存期限和名单线索。"
+    },
+    "qwertyzhu/legal-writing-deai": {
+      "primary_capability": "legal-documents",
+      "capabilities": [
+        "legal-documents"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "本地脚本、可选模型 API"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "按文种核对敏感要素，在 Word 中保留原生修订和批注",
+      "cautions": [
+        "网页调用外部模型会发送文本并在浏览器本地保存密钥，慎用共享设备"
+      ],
+      "selection_reason": "按文种核对敏感要素，在 Word 中保留原生修订和批注。"
+    },
+    "Terry0918/DataPass": {
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance",
+        "cross-border-arbitration"
+      ],
+      "setup": {
+        "mode": "reference",
+        "difficulty": "ready",
+        "services": [
+          "浏览器"
+        ]
+      },
+      "data_path": "local",
+      "summary": "离线整理 GDPR 影响评估、角色划分、跨境传输和隐私政策工作稿",
+      "cautions": [
+        "先确认实际数据流与适用法域，模板不能替代业务访谈"
+      ],
+      "selection_reason": "离线整理 GDPR 影响评估、角色划分、跨境传输和隐私政策工作稿。"
+    },
+    "Tiger1136/laoyouju-ai": {
+      "primary_capability": "labor-family",
+      "capabilities": [
+        "labor-family",
+        "legal-research"
+      ],
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "本地资料库、问答需 DeepSeek 服务"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "检索劳动争议案例及规范，按证据等级整理问答依据",
+      "cautions": [
+        "公开代码仅含基础资料，官网扩展功能另计。内容许可单列，联网提问先去除个人信息"
+      ],
+      "selection_reason": "检索劳动争议案例及规范，按证据等级整理问答依据。"
+    },
+    "moonqianqiu/ZhiBiao": {
+      "primary_capability": "corporate-ma",
+      "capabilities": [
+        "corporate-ma",
+        "legal-documents"
+      ],
+      "setup": {
+        "mode": "self_host",
+        "difficulty": "technical",
+        "services": [
+          "Python、PostgreSQL、LibreOffice、可选模型 API"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "从招标文件定位评分与否决条款，逐章生成投标初稿、Word 文件和自查表",
+      "cautions": [
+        "扫描件须另做 OCR，使用外部模型时材料可能出站。检出仓库须支持 Git SHA-256"
+      ],
+      "selection_reason": "从招标文件定位评分与否决条款，逐章生成投标初稿、Word 文件和自查表。"
+    },
+    "Sensitiveh/legal-extraction-evals": {
+      "primary_capability": "datasets-models",
+      "capabilities": [
+        "datasets-models",
+        "litigation"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python、按需配置模型"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "用合成民事判决检验字段结构、原文定位和两次抽取结果的差异",
+      "cautions": [
+        "合成样本不能代表真实判决，字段能定位也不保证法律含义正确"
+      ],
+      "selection_reason": "用合成民事判决检验字段结构、原文定位和两次抽取结果的差异。"
+    },
+    "PerryLink/dsh-evidence-check": {
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "DeepSeek Harness"
+        ]
+      },
+      "data_path": "local",
+      "summary": "只读检查结构化证据清单中的待证事实、来源、日期、编号和缺项",
+      "cautions": [
+        "部分规则需配置才执行，跳过项和警告须单独处理。未验证证据真实性"
+      ],
+      "selection_reason": "只读检查结构化证据清单中的待证事实、来源、日期、编号和缺项。"
+    },
+    "arcstanx-dot/tenderguard-cn": {
+      "primary_capability": "corporate-ma",
+      "capabilities": [
+        "corporate-ma",
+        "legal-documents"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python 3.10+、可选 Agent"
+        ]
+      },
+      "data_path": "local",
+      "summary": "对照招标、答疑和多标段投标文件，检查编号、金额、工期及人员是否一致",
+      "cautions": [
+        "不含扫描件 OCR，机械比对无法验证资质。外围 Agent 可能外发片段"
+      ],
+      "selection_reason": "对照招标、答疑和多标段投标文件，检查编号、金额、工期及人员是否一致。"
+    },
+    "WJY0319/ai-privacy-auditor": {
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance",
+        "cross-border-arbitration"
+      ],
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python、网页检查需 Chrome"
+        ]
+      },
+      "data_path": "mixed",
+      "summary": "把隐私政策原文与浏览器跨站请求、Cookie 元数据对照，可离线复查差异",
+      "cautions": [
+        "真实访问会执行网页脚本，保存的正文为明文。一次访问不能说明全部后台处理"
+      ],
+      "selection_reason": "把隐私政策原文与浏览器跨站请求、Cookie 元数据对照，可离线复查差异。"
     }
   }
 }

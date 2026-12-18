@@ -64,7 +64,7 @@
     {
       "id": "cross-border-arbitration",
       "title": "涉外与仲裁",
-      "description": "域外研究、制裁筛查和跨境合同；国际仲裁仍是缺口。",
+      "description": "域外研究、制裁筛查、跨境合同和国际商事仲裁。",
       "order": 11
     },
     {
@@ -106,10 +106,7 @@
       "title": "大型法律 Skill 库",
       "homepage": false,
       "decision_basis": "比较 Skill 数量、路由结构、测试框架、中国法适配和上游关系。",
-      "primary": {
-        "project": "zgbrenner/agentcounsel",
-        "reason": "221 个 Skill 并有仓库验证脚本和核心单元测试。"
-      },
+      "primary": null,
       "alternatives": [
         {
           "project": "CSlawyer1985/claude-for-legal-ZH",
@@ -120,7 +117,7 @@
           "reason": "适合需要上游通用法律方法库的用户。"
         }
       ],
-      "gap": null,
+      "gap": "原首选已无法公开访问。现有备选可按法域选用，尚缺同等规模且经验证的中文套件。",
       "order": 2
     },
     {
@@ -188,7 +185,7 @@
       "homepage": false,
       "decision_basis": "区分合同审查与基于固定模板、事实字段的自动填写。",
       "primary": {
-        "project": "TracyWang95/DataInfra-Agentic-Contract-Filler-Skill",
+        "project": "ttttccxxui/DataInfra-Agentic-Contract-Filler-Skill",
         "reason": "面向国家数据局合同模板的专项填写 Skill，任务边界清晰。"
       },
       "alternatives": [],
@@ -282,7 +279,7 @@
       },
       "alternatives": [
         {
-          "project": "TracyWang95/DataInfra-RedactionEverything",
+          "project": "ttttccxxui/DataInfra-RedactionEverything",
           "reason": "多格式、OCR、视觉定位和人工复核更强，548 项后端测试通过，但部署门槛高。"
         }
       ],
@@ -829,12 +826,7 @@
         "project": "imchongliu/foreign-law-research",
         "reason": "面向中国律师的域外法研究路径，强调公开一手法源。"
       },
-      "alternatives": [
-        {
-          "project": "bellaaaaxu/canada-law",
-          "reason": "适合需要 BC 省及加拿大联邦劳动法官方现行文本、中文术语映射和可运行 MCP 的用户。"
-        }
-      ],
+      "alternatives": [],
       "gap": null,
       "order": 26
     },
@@ -878,7 +870,7 @@
       },
       "alternatives": [
         {
-          "project": "TracyWang95/DataInftra-CrossBoardTrustedDataPace-SanctionScreening",
+          "project": "ttttccxxui/DataInftra-CrossBoardTrustedDataPace-SanctionScreening",
           "reason": "更偏跨境数据空间与律师工作流，但当前只完成仓库审阅。"
         }
       ],
@@ -893,7 +885,7 @@
       "decision_basis": "要求至少覆盖程序管理、书状、证据、庭审或裁决书工作流，不用域外法检索项目代替。",
       "primary": null,
       "alternatives": [],
-      "gap": "当前索引只有域外法、制裁和跨境合同最近邻，缺成熟中文开源国际仲裁全流程。",
+      "gap": "完整索引已有涉外商事仲裁套件，具体机构规则、跨境执行路径和全流程交付仍需逐案验证。",
       "order": 28
     },
     {
@@ -947,13 +939,8 @@
       "homepage": false,
       "decision_basis": "比较债权申报、审查、重整计划、管理人工作和清算流程。",
       "primary": null,
-      "alternatives": [
-        {
-          "project": "f4de01/lawyer-workbench-v3",
-          "reason": "12 模块、72 节点衔接破产材料、官方模板、DOCX 和办理状态；本机出件测试有失败及渲染跳过，仅作方法备选。"
-        }
-      ],
-      "gap": "已有破产业务方法备选，尚未完成真实案件连续验收和跨环境出件验证。",
+      "alternatives": [],
+      "gap": "原备选已无法公开访问，尚缺可连续验证债权申报、重整及清算出件的工具。",
       "order": 30.1
     },
     {
@@ -1082,10 +1069,10 @@
     },
     {
       "id": "tracy",
-      "name": "Tracy / TracyWang95",
+      "name": "Tracy / ttttccxxui",
       "projects": [
-        "TracyWang95/DataInfra-RedactionEverything",
-        "TracyWang95/DataInftra-CrossBoardTrustedDataPace-SanctionScreening"
+        "ttttccxxui/DataInfra-RedactionEverything",
+        "ttttccxxui/DataInftra-CrossBoardTrustedDataPace-SanctionScreening"
       ],
       "coverage": "多格式本地脱敏、标准合同填写、跨境制裁筛查",
       "reason": "在多格式本地脱敏和跨境制裁工作流上有实质性工程或方法。",

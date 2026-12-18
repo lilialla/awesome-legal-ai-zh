@@ -306,8 +306,8 @@ class RepositoryAcceptanceTests(unittest.TestCase):
             "cat-xierluo/legal-skills",
             "cat-xierluo/contract-copilot.skill",
             "cat-xierluo/SuitAgent",
-            "TracyWang95/DataInfra-RedactionEverything",
-            "TracyWang95/DataInftra-CrossBoardTrustedDataPace-SanctionScreening",
+            "ttttccxxui/DataInfra-RedactionEverything",
+            "ttttccxxui/DataInftra-CrossBoardTrustedDataPace-SanctionScreening",
             "CSlawyer1985/claude-for-legal-ZH",
         ):
             self.assertIn(project_id, self.readme)

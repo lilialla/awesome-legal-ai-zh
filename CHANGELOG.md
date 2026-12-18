@@ -5,6 +5,38 @@
 
 ---
 
+## 2026-12-18
+
+### 新增
+
+10 月 29 日至 12 月 18 日共整理出 63 个不同候选。新增 **54 项**，完整索引由 **370 项增至 424 项**。另有 2 项沿用原条目，7 项因功能重合、公开访问、检查结果或许可限制暂未单列。
+
+- 投标可先用 [智标](https://github.com/moonqianqiu/ZhiBiao) 定位评分和否决条款、编写初稿，再用 [TenderGuard](https://github.com/arcstanx-dot/tenderguard-cn) 对照答疑、标段、金额和人员。扫描件须先做文字识别。
+- 争议解决新增[请求权基础检视](https://github.com/wusuozhang/civil-claim-basis-review)、[证据清单核对](https://github.com/PerryLink/dsh-evidence-check)、[执行律师顾问套件](https://github.com/Terry0918/enforcement-lawyer-advisory-suite)和[涉外商事仲裁套件](https://github.com/Youchu-lawhub/commercial-arbitration-suite)。证据清单检查中，缺少配置而跳过的规则要另行核对。
+- 合规工作可用[案小备](https://github.com/BeiAnBang/anxiaobei)梳理备案材料，用[渡数](https://github.com/Terry0918/DataPass)整理数据保护影响评估，或用[名单核查工具](https://github.com/guoy0701/aml-list-screen)在本地比对客户信息。自动下载只覆盖联合国名单。
+
+### 按主要用途列示新增项目
+
+- **合同审查与红线（2）**　[合同哨兵 ContractGuard](https://github.com/lj105183000/ContractGuard)、[采购合同审查 Agent](https://github.com/kennywu411-dev/contract-review-agent)。
+- **律所与案件运营（3）**　[Stella 法律工作台](https://github.com/liu-zongjin/apex-legal-os)、[衡账](https://github.com/pansong-law/hengzhang-open)、[法律服务招标雷达](https://github.com/137330246/legal-tender-radar)。
+- **涉外与仲裁（5）**　[涉外商事仲裁套件](https://github.com/Youchu-lawhub/commercial-arbitration-suite)、[海外用工条款核验](https://github.com/AlexDou-Y/employment-terms-probation-verification)、[Arthur MCP](https://github.com/beerbottle90/arthurlegal-mcp)、[合同中英对照翻译](https://github.com/The-Data-Galaxy/translate-legal-contracts)、[CPSC 电子申报转换](https://github.com/guoy0701/cpsc-efile-cn)。
+- **知识产权与竞争法（4）**　[Sati 专利工作台](https://github.com/xujian519/sati)、[中文文字商标初筛](https://github.com/SinHom/trademark-review)、[中国商标申请工具箱](https://github.com/fangwenhe/china-trademark-toolkit)、[短剧出海权利核查](https://github.com/panzehui-gh/short-drama-ip-guard)。
+- **数据合规与脱敏（8）**　[Cece 合同脱敏](https://github.com/whatcccup/cece_legal_skills)、[Clauseproof](https://github.com/yuluo554/clauseproof)、[案小备](https://github.com/BeiAnBang/anxiaobei)、[法律文书脱敏与还原](https://github.com/aliceyzy101369-maker/legal-redact)、[反洗钱名单核查](https://github.com/guoy0701/aml-list-screen)、[贵金属反洗钱台账](https://github.com/guoy0701/gold-aml-ledger)、[渡数 DataPass](https://github.com/Terry0918/DataPass)、[隐私政策核查](https://github.com/WJY0319/ai-privacy-auditor)。
+- **综合套件（4）**　[XTLaw](https://github.com/QAyong/XTLaw)、[商业律师 Julie](https://github.com/MasterBenC/commercial-lawyer-julie)、[Excel1949 中国法律专家团](https://github.com/AIExcel1949/excel1949-cn-legal-skills)、[中国律师 AI 工具箱](https://github.com/qwertyzhu/cn-lawyer-ai-toolbox)。
+- **诉讼、证据与期限（9）**　[民事请求权基础检视](https://github.com/wusuozhang/civil-claim-basis-review)、[LexVault 卷宗阅卷](https://github.com/l252916991-cyber/law-review-local)、[民间借贷追偿](https://github.com/yizhi-shi/loan_recovery_skills)、[行政处罚申辩工作流](https://github.com/wheelcog778/legal-defense-multi-agent)、[问律](https://github.com/mazihua-lgtm/wenlv)、[诉序 ClaimFlow](https://github.com/Bigchaozi/ClaimFlow-Agent)、[鉴定式案例分析](https://github.com/liujunchao-nju/gutachten-cn)、[执行律师顾问套件](https://github.com/Terry0918/enforcement-lawyer-advisory-suite)、[证据清单核对](https://github.com/PerryLink/dsh-evidence-check)。
+- **劳动、家事与个人权益（4）**　[Laborcheck](https://github.com/kennywu411-dev/laborcheck)、[ArbiBuddy](https://github.com/windstudio/arbibuddy)、[用工台账与仲裁证据包](https://github.com/liuhange789/dsh-employment-ledger)、[劳有据](https://github.com/Tiger1136/laoyouju-ai)。
+- **辅助与相邻资源（1）**　[律师科普视频素材库](https://github.com/XJHwxjb/lawyer-svg-kit)。
+- **数据集、模型与评测（3）**　[Open Surgeon](https://github.com/toprakkara/open-surgeon)、[VeriCorpus](https://github.com/wasabihu/vericorpus)、[裁判文书字段抽取评测](https://github.com/Sensitiveh/legal-extraction-evals)。
+- **法规与案例检索（3）**　[中国法规版本历史](https://github.com/lexifina/china-law)、[Treelaw 法律指引库](https://github.com/giao-123-sun/treelaw-guides)、[民法典实务研习手册](https://github.com/qwertyzhu/civil-code-handbook-open)。
+- **法律文书与 OCR（6）**　[律师文风工坊](https://github.com/ly15056076670/legal-voice-studio)、[英文法律文书校对](https://github.com/RHGoodway/legal-proofread)、[中文法学引注](https://github.com/liujunchao-nju/cn-legal-citation)、[法律文书范文与装配](https://github.com/liujunchao-nju/legal-writing-samples)、[民事诉讼文书排版](https://github.com/tanchangde/quarto-lawsuit-typst)、[中文法律文书润色](https://github.com/qwertyzhu/legal-writing-deai)。
+- **公司、投融资与并购（2）**　[智标 ZhiBiao](https://github.com/moonqianqiu/ZhiBiao)、[TenderGuard 招投标核对](https://github.com/arcstanx-dot/tenderguard-cn)。
+
+### 原有条目与核验范围
+
+- 更新 13 个迁移或更名的仓库地址。LabourLawyer 和 AI WorkDeck 分别沿用 Partlawyer-LAA 和 zeweihan/aiworkdeck 的原条目，未重复计数。
+- 首页保留 27 项任务及其首选。原有项目中 10 个公开地址返回 404，4 个仓库已归档，均仅保留历史索引。撤下大型法律 Skill 库原首选 agentcounsel、域外法律研究备选 canada-law 和破产业务备选 lawyer-workbench-v3。公开地址失效不代表项目已删除。
+- 全量刷新 GitHub 元数据。424 项中有 292 项达到仓库审阅或更深层级。新增项目按固定版本核对说明、文件树、许可和可见的自动检查，统一标为仓库审阅。历史版本测试未计作本次复测。无法访问的项目没有当期 Star 数据，索引中的 0 为占位值。
+
 ## 2026-10-28
 
 ### 新增

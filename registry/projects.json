@@ -889,9 +889,10 @@
         "services": []
       },
       "data_path": "unknown",
-      "recommendation": "indexed",
+      "recommendation": "retired",
       "selection_reason": "",
       "cautions": [
+        "仓库已归档，仅作历史索引",
         "GitHub 未识别许可证，复制、修改或分发前需另行核验"
       ],
       "relationships": [],
@@ -1653,9 +1654,10 @@
         "services": []
       },
       "data_path": "local",
-      "recommendation": "indexed",
+      "recommendation": "retired",
       "selection_reason": "",
       "cautions": [
+        "仓库已归档，仅作历史索引",
         "截至元数据快照已超过一年未更新，保留为历史或基础资源"
       ],
       "relationships": [],
@@ -2585,6 +2587,7 @@
       "recommendation": "indexed",
       "selection_reason": "",
       "cautions": [
+        "截至元数据快照已超过一年未更新，保留为历史或基础资源",
         "GitHub 未识别许可证，复制、修改或分发前需另行核验"
       ],
       "relationships": [],
@@ -3482,7 +3485,6 @@
       "recommendation": "indexed",
       "selection_reason": "",
       "cautions": [
-        "截至元数据快照已超过一年未更新，保留为历史或基础资源",
         "GitHub 未识别许可证，复制、修改或分发前需另行核验"
       ],
       "relationships": [],
@@ -3586,49 +3588,57 @@
       "legacy_category": "tech-foundation"
     },
     {
-      "id": "DerpZhenjun/Partlawyer-LAA",
-      "aliases": [],
+      "id": "DerpZhenjun/LabourLawyer",
+      "aliases": [
+        "DerpZhenjun/Partlawyer-LAA"
+      ],
       "source": "github",
-      "url": "https://github.com/DerpZhenjun/Partlawyer-LAA",
-      "name": "Partlawyer-LAA",
+      "url": "https://github.com/DerpZhenjun/LabourLawyer",
+      "name": "LabourLawyer",
       "scope": "core",
-      "kind": "resource",
-      "primary_capability": "legal-research",
+      "kind": "app",
+      "primary_capability": "labor-family",
       "capabilities": [
-        "legal-research"
+        "labor-family",
+        "litigation",
+        "legal-documents"
       ],
       "jurisdictions": [
-        "general"
+        "prc"
       ],
-      "summary": "法规与案例检索相关开源项目；旧版 README 未单独展示，待能力页说明。",
+      "summary": "按地区生成劳动仲裁申请书、证据清单并提示当地办理材料",
       "setup": {
-        "mode": "reference",
-        "difficulty": "reference",
+        "mode": "install",
+        "difficulty": "ready",
         "services": [
-          "外部 LLM"
+          "可选模型服务"
         ]
       },
-      "data_path": "not_applicable",
+      "data_path": "mixed",
       "recommendation": "indexed",
-      "selection_reason": "",
-      "cautions": [],
+      "selection_reason": "按地区生成劳动仲裁申请书、证据清单并提示当地办理材料。",
+      "cautions": [
+        "各地指南与可生成文书的覆盖范围不同，提交前核对当地要求"
+      ],
       "relationships": [],
       "source_grade": "verified",
       "review": {
         "depth": "repo_read",
-        "reviewed_at": "2026-07-19",
+        "reviewed_at": "2026-12-18",
         "evidence": [
-          "GitHub API metadata verified.",
-          "Repository README and recursive file tree reviewed."
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/DerpZhenjun/LabourLawyer/tree/40dafcc2de00f443441828d2456be503145deb8c",
+          "https://github.com/DerpZhenjun/LabourLawyer/blob/40dafcc2de00f443441828d2456be503145deb8c/README.md",
+          "GitHub checks SUCCESS · https://github.com/DerpZhenjun/LabourLawyer/commit/40dafcc2de00f443441828d2456be503145deb8c/checks"
         ],
         "signals": {
           "skill_files": 0,
-          "test_files": 3,
-          "code_files": 266,
+          "test_files": 194,
+          "code_files": 915,
           "tree_truncated": false
         }
       },
-      "legacy_category": "retrieval-mcp"
+      "legacy_category": "labor-family-personal"
     },
     {
       "id": "dgunning/edgartools",
@@ -4025,10 +4035,11 @@
         "services": []
       },
       "data_path": "local",
-      "recommendation": "indexed",
+      "recommendation": "retired",
       "selection_reason": "",
       "cautions": [
-        "涉及登录态或访问令牌，使用前核验获取方式与平台条款"
+        "涉及登录态或访问令牌，使用前核验获取方式与平台条款",
+        "仓库已归档，仅作历史索引"
       ],
       "relationships": [],
       "source_grade": "verified",
@@ -4761,10 +4772,12 @@
       "legacy_category": "llm"
     },
     {
-      "id": "FunAudioLLM/CosyVoice",
-      "aliases": [],
+      "id": "QwenAudio/CosyVoice",
+      "aliases": [
+        "FunAudioLLM/CosyVoice"
+      ],
       "source": "github",
-      "url": "https://github.com/FunAudioLLM/CosyVoice",
+      "url": "https://github.com/QwenAudio/CosyVoice",
       "name": "CosyVoice",
       "scope": "adjacent",
       "kind": "resource",
@@ -5002,7 +5015,9 @@
       "data_path": "unknown",
       "recommendation": "indexed",
       "selection_reason": "",
-      "cautions": [],
+      "cautions": [
+        "截至元数据快照已超过一年未更新，保留为历史或基础资源"
+      ],
       "relationships": [],
       "source_grade": "verified",
       "review": {
@@ -5302,9 +5317,12 @@
         "services": []
       },
       "data_path": "not_applicable",
-      "recommendation": "indexed",
+      "recommendation": "retired",
       "selection_reason": "",
-      "cautions": [],
+      "cautions": [
+        "仓库当前不可访问",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
+      ],
       "relationships": [],
       "source_grade": "verified",
       "review": {
@@ -5945,9 +5963,7 @@
       "data_path": "unknown",
       "recommendation": "indexed",
       "selection_reason": "",
-      "cautions": [
-        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
-      ],
+      "cautions": [],
       "relationships": [],
       "source_grade": "verified",
       "review": {
@@ -6161,9 +6177,7 @@
       "data_path": "unknown",
       "recommendation": "indexed",
       "selection_reason": "",
-      "cautions": [
-        "截至元数据快照已超过一年未更新，保留为历史或基础资源"
-      ],
+      "cautions": [],
       "relationships": [],
       "source_grade": "verified",
       "review": {
@@ -7195,12 +7209,14 @@
         ]
       },
       "data_path": "mixed",
-      "recommendation": "indexed",
+      "recommendation": "retired",
       "selection_reason": "作为法律工作流链和 Skill 编排方法论有实际参考价值，能帮助把复杂案件分析拆成可复核步骤；但不是开箱即用的完整法律 Agent。",
       "cautions": [
         "推理层 3 个 Skill 因 CC BY-NC-ND 未随仓分发，需用户自行取得并本地接线",
         "回归测试主要是手动 checklist，本轮未发现自动化测试目录",
-        "含可选商业数据库/API 和本地知识库配置，使用前需核验授权、路径和数据流"
+        "含可选商业数据库/API 和本地知识库配置，使用前需核验授权、路径和数据流",
+        "仓库当前不可访问",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
       ],
       "relationships": [],
       "source_grade": "verified",
@@ -7706,9 +7722,7 @@
       "data_path": "not_applicable",
       "recommendation": "indexed",
       "selection_reason": "",
-      "cautions": [
-        "截至元数据快照已超过一年未更新，保留为历史或基础资源"
-      ],
+      "cautions": [],
       "relationships": [],
       "source_grade": "verified",
       "review": {
@@ -8061,7 +8075,9 @@
       "data_path": "unknown",
       "recommendation": "indexed",
       "selection_reason": "",
-      "cautions": [],
+      "cautions": [
+        "截至元数据快照已超过一年未更新，保留为历史或基础资源"
+      ],
       "relationships": [],
       "source_grade": "verified",
       "review": {
@@ -9217,6 +9233,7 @@
       "recommendation": "indexed",
       "selection_reason": "",
       "cautions": [
+        "截至元数据快照已超过一年未更新，保留为历史或基础资源",
         "GitHub 未识别许可证，复制、修改或分发前需另行核验"
       ],
       "relationships": [],
@@ -10594,9 +10611,12 @@
         "services": []
       },
       "data_path": "unknown",
-      "recommendation": "indexed",
+      "recommendation": "retired",
       "selection_reason": "",
-      "cautions": [],
+      "cautions": [
+        "仓库当前不可访问",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
+      ],
       "relationships": [],
       "source_grade": "verified",
       "review": {
@@ -10775,7 +10795,6 @@
       "recommendation": "indexed",
       "selection_reason": "",
       "cautions": [
-        "截至元数据快照已超过一年未更新，保留为历史或基础资源",
         "GitHub 未识别许可证，复制、修改或分发前需另行核验"
       ],
       "relationships": [],
@@ -10892,10 +10911,12 @@
       "legacy_category": "corp-finance-ma-dd"
     },
     {
-      "id": "SamurAIGPT/AI-Youtube-Shorts-Generator",
-      "aliases": [],
+      "id": "Anil-matcha/AI-Youtube-Shorts-Generator",
+      "aliases": [
+        "SamurAIGPT/AI-Youtube-Shorts-Generator"
+      ],
       "source": "github",
-      "url": "https://github.com/SamurAIGPT/AI-Youtube-Shorts-Generator",
+      "url": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator",
       "name": "AI-Youtube-Shorts-Generator",
       "scope": "adjacent",
       "kind": "resource",
@@ -10915,9 +10936,7 @@
       "data_path": "not_applicable",
       "recommendation": "indexed",
       "selection_reason": "",
-      "cautions": [
-        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
-      ],
+      "cautions": [],
       "relationships": [],
       "source_grade": "verified",
       "review": {
@@ -11064,10 +11083,12 @@
       "legacy_category": "ppt-assets"
     },
     {
-      "id": "SciPhi-AI/R2R",
-      "aliases": [],
+      "id": "ehl-markets/R2R",
+      "aliases": [
+        "SciPhi-AI/R2R"
+      ],
       "source": "github",
-      "url": "https://github.com/SciPhi-AI/R2R",
+      "url": "https://github.com/ehl-markets/R2R",
       "name": "R2R",
       "scope": "adjacent",
       "kind": "dataset",
@@ -11087,7 +11108,9 @@
       "data_path": "not_applicable",
       "recommendation": "indexed",
       "selection_reason": "",
-      "cautions": [],
+      "cautions": [
+        "截至元数据快照已超过一年未更新，保留为历史或基础资源"
+      ],
       "relationships": [],
       "source_grade": "verified",
       "review": {
@@ -11295,11 +11318,13 @@
       "legacy_category": "data-compliance"
     },
     {
-      "id": "shawndeng321/hermes-obsidian-legal-cssci-wiki-writing-skills",
-      "aliases": [],
+      "id": "shawndeng321/legal-academic-research-skills",
+      "aliases": [
+        "shawndeng321/hermes-obsidian-legal-cssci-wiki-writing-skills"
+      ],
       "source": "github",
-      "url": "https://github.com/shawndeng321/hermes-obsidian-legal-cssci-wiki-writing-skills",
-      "name": "hermes-obsidian-legal-cssci-wiki-writing-skills",
+      "url": "https://github.com/shawndeng321/legal-academic-research-skills",
+      "name": "legal-academic-research-skills",
       "scope": "support",
       "kind": "suite",
       "primary_capability": "supporting-resources",
@@ -11477,11 +11502,13 @@
       "legacy_category": "criminal-admin-exec"
     },
     {
-      "id": "skala-io/legal-skills",
-      "aliases": [],
+      "id": "skala-io/skala-legal-skills",
+      "aliases": [
+        "skala-io/legal-skills"
+      ],
       "source": "github",
-      "url": "https://github.com/skala-io/legal-skills",
-      "name": "legal-skills",
+      "url": "https://github.com/skala-io/skala-legal-skills",
+      "name": "skala-legal-skills",
       "scope": "core",
       "kind": "suite",
       "primary_capability": "corporate-ma",
@@ -11627,7 +11654,9 @@
       "data_path": "unknown",
       "recommendation": "indexed",
       "selection_reason": "",
-      "cautions": [],
+      "cautions": [
+        "截至元数据快照已超过一年未更新，保留为历史或基础资源"
+      ],
       "relationships": [],
       "source_grade": "verified",
       "review": {
@@ -11673,6 +11702,7 @@
       "recommendation": "indexed",
       "selection_reason": "",
       "cautions": [
+        "截至元数据快照已超过一年未更新，保留为历史或基础资源",
         "GitHub 未识别许可证，复制、修改或分发前需另行核验"
       ],
       "relationships": [],
@@ -12521,10 +12551,12 @@
       "legacy_category": "data-compliance"
     },
     {
-      "id": "TracyWang95/AnythingButLaw",
-      "aliases": [],
+      "id": "ttttccxxui/AnythingButLaw",
+      "aliases": [
+        "TracyWang95/AnythingButLaw"
+      ],
       "source": "github",
-      "url": "https://github.com/TracyWang95/AnythingButLaw",
+      "url": "https://github.com/ttttccxxui/AnythingButLaw",
       "name": "AnythingButLaw",
       "scope": "core",
       "kind": "skill",
@@ -12564,10 +12596,12 @@
       "legacy_category": "skill-suite"
     },
     {
-      "id": "TracyWang95/awesome-law-firm-design-md",
-      "aliases": [],
+      "id": "ttttccxxui/awesome-law-firm-design-md",
+      "aliases": [
+        "TracyWang95/awesome-law-firm-design-md"
+      ],
       "source": "github",
-      "url": "https://github.com/TracyWang95/awesome-law-firm-design-md",
+      "url": "https://github.com/ttttccxxui/awesome-law-firm-design-md",
       "name": "awesome-law-firm-design-md",
       "scope": "core",
       "kind": "resource",
@@ -12610,10 +12644,12 @@
       "legacy_category": "law-firm-mgmt"
     },
     {
-      "id": "TracyWang95/DataInfra-Agentic-Contract-Filler-Skill",
-      "aliases": [],
+      "id": "ttttccxxui/DataInfra-Agentic-Contract-Filler-Skill",
+      "aliases": [
+        "TracyWang95/DataInfra-Agentic-Contract-Filler-Skill"
+      ],
       "source": "github",
-      "url": "https://github.com/TracyWang95/DataInfra-Agentic-Contract-Filler-Skill",
+      "url": "https://github.com/ttttccxxui/DataInfra-Agentic-Contract-Filler-Skill",
       "name": "DataInfra-Agentic-Contract-Filler-Skill",
       "scope": "core",
       "kind": "skill",
@@ -12655,10 +12691,12 @@
       "legacy_category": "contract-doc-ip"
     },
     {
-      "id": "TracyWang95/DataInfra-RedactionEverything",
-      "aliases": [],
+      "id": "ttttccxxui/DataInfra-RedactionEverything",
+      "aliases": [
+        "TracyWang95/DataInfra-RedactionEverything"
+      ],
       "source": "github",
-      "url": "https://github.com/TracyWang95/DataInfra-RedactionEverything",
+      "url": "https://github.com/ttttccxxui/DataInfra-RedactionEverything",
       "name": "DataInfra-RedactionEverything",
       "scope": "core",
       "kind": "app",
@@ -12703,10 +12741,12 @@
       "legacy_category": "data-compliance"
     },
     {
-      "id": "TracyWang95/DataInftra-CrossBoardTrustedDataPace-SanctionScreening",
-      "aliases": [],
+      "id": "ttttccxxui/DataInftra-CrossBoardTrustedDataPace-SanctionScreening",
+      "aliases": [
+        "TracyWang95/DataInftra-CrossBoardTrustedDataPace-SanctionScreening"
+      ],
       "source": "github",
-      "url": "https://github.com/TracyWang95/DataInftra-CrossBoardTrustedDataPace-SanctionScreening",
+      "url": "https://github.com/ttttccxxui/DataInftra-CrossBoardTrustedDataPace-SanctionScreening",
       "name": "DataInftra-CrossBoardTrustedDataPace-SanctionScreening",
       "scope": "core",
       "kind": "skill",
@@ -12746,10 +12786,12 @@
       "legacy_category": "cross-border-arbitration"
     },
     {
-      "id": "TracyWang95/legal-prompts-for-gpt",
-      "aliases": [],
+      "id": "ttttccxxui/legal-prompts-for-gpt",
+      "aliases": [
+        "TracyWang95/legal-prompts-for-gpt"
+      ],
       "source": "github",
-      "url": "https://github.com/TracyWang95/legal-prompts-for-gpt",
+      "url": "https://github.com/ttttccxxui/legal-prompts-for-gpt",
       "name": "legal-prompts-for-gpt",
       "scope": "core",
       "kind": "suite",
@@ -14297,53 +14339,58 @@
       "legacy_category": "criminal-admin-exec"
     },
     {
-      "id": "zeweihan/aiworkdeck",
-      "aliases": [],
+      "id": "AI-WorkDeck/aiworkdeck",
+      "aliases": [
+        "zeweihan/aiworkdeck"
+      ],
       "source": "github",
-      "url": "https://github.com/zeweihan/aiworkdeck",
-      "name": "aiworkdeck",
+      "url": "https://github.com/AI-WorkDeck/aiworkdeck",
+      "name": "AI WorkDeck",
       "scope": "core",
-      "kind": "mcp",
-      "primary_capability": "starter-suites",
+      "kind": "app",
+      "primary_capability": "legal-documents",
       "capabilities": [
-        "starter-suites"
+        "legal-documents",
+        "litigation",
+        "law-firm-operations"
       ],
       "jurisdictions": [
         "general"
       ],
-      "summary": "💎AI 原生「律师版 VS Code」工作台：案件/文件树 + Agent + 插件 + WPS 在线编辑 + OCR + 证据链（AGPLv3 可私有化）",
+      "summary": "按事项管理案卷、Word 原生修订、证据位置和版本协作",
       "setup": {
-        "mode": "config",
-        "difficulty": "account_required",
+        "mode": "install",
+        "difficulty": "technical",
         "services": [
-          "北大法宝",
-          "外部 LLM"
+          "可选模型、插件及协作服务"
         ]
       },
       "data_path": "mixed",
       "recommendation": "indexed",
-      "selection_reason": "",
+      "selection_reason": "按事项管理案卷、Word 原生修订、证据位置和版本协作。",
       "cautions": [
-        "涉及登录态或访问令牌，使用前核验获取方式与平台条款",
-        "发现自动上传或遥测描述，处理客户材料前需复核数据流"
+        "同步、遥测及第三方插件的数据范围须逐项核对，云端模型可能接触客户文件"
       ],
       "relationships": [],
       "source_grade": "verified",
       "review": {
         "depth": "repo_read",
-        "reviewed_at": "2026-07-19",
+        "reviewed_at": "2026-12-18",
         "evidence": [
-          "GitHub API metadata verified.",
-          "Repository README and recursive file tree reviewed."
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/AI-WorkDeck/aiworkdeck/tree/93f933af5948696c5ed2e4d6c4bd21c42229635a",
+          "https://github.com/AI-WorkDeck/aiworkdeck/blob/93f933af5948696c5ed2e4d6c4bd21c42229635a/README.md",
+          "GitHub checks SUCCESS · https://github.com/AI-WorkDeck/aiworkdeck/commit/93f933af5948696c5ed2e4d6c4bd21c42229635a/checks",
+          "GitHub Release · https://github.com/AI-WorkDeck/aiworkdeck/releases/tag/v0.95.2"
         ],
         "signals": {
-          "skill_files": 0,
-          "test_files": 96,
-          "code_files": 571,
+          "skill_files": 3,
+          "test_files": 2848,
+          "code_files": 4581,
           "tree_truncated": false
         }
       },
-      "legacy_category": "skill-suite"
+      "legacy_category": "contract-doc-ip"
     },
     {
       "id": "zgbrenner/agentcounsel",
@@ -14367,9 +14414,12 @@
         "services": []
       },
       "data_path": "unknown",
-      "recommendation": "primary",
-      "selection_reason": "",
-      "cautions": [],
+      "recommendation": "retired",
+      "selection_reason": "已移出原推荐或备选，保留历史审阅记录。",
+      "cautions": [
+        "仓库当前不可访问",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
+      ],
       "relationships": [],
       "source_grade": "verified",
       "review": {
@@ -14808,9 +14858,7 @@
       "data_path": "local",
       "recommendation": "alternative",
       "selection_reason": "",
-      "cautions": [
-        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
-      ],
+      "cautions": [],
       "relationships": [],
       "source_grade": "verified",
       "review": {
@@ -15212,7 +15260,8 @@
       "cautions": [
         "至少需要 20 篇有权使用的完整文章；采集、存储和生成时须处理版权、隐私、署名及模仿特定在世作者的边界",
         "主仓无代码、自动化测试、CI、tag 或 Release；关联研究语料未公开，效果数字和优于其他工具的宣传未获独立复核",
-        "关联检查脚本对零中文字分组存在除零缺陷；正式发布前仍需人工核对事实、引文、法律依据和账号风格一致性"
+        "关联检查脚本对零中文字分组存在除零缺陷；正式发布前仍需人工核对事实、引文、法律依据和账号风格一致性",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
       ],
       "relationships": [],
       "source_grade": "verified",
@@ -15425,12 +15474,13 @@
         ]
       },
       "data_path": "mixed",
-      "recommendation": "alternative",
+      "recommendation": "retired",
       "selection_reason": "提供破产业务节点与模板交付的一体化方法，补充通用案件工作台缺少的垂直流程。",
       "cautions": [
         "代码与文档 LICENSE 为 MIT，GitHub 识别 NOASSERTION；随仓第三方官方模板和指引不在 MIT 覆盖范围。",
         "2026-09-24 出件模块 75 项测试：59 passed / 1 failed / 15 skipped；失败为隔离测试进程缺 docx，跳过项涉及本机缺渲染通道，未做全套或真实破产案件验收。",
         "已有 v0.2.0 Release；发布流程不等于功能测试通过。材料在工作目录处理，但宿主云模型可能接触材料。",
+        "仓库当前不可访问",
         "GitHub 未识别许可证，复制、修改或分发前需另行核验"
       ],
       "relationships": [],
@@ -15866,12 +15916,13 @@
         ]
       },
       "data_path": "mixed",
-      "recommendation": "alternative",
+      "recommendation": "retired",
       "selection_reason": "相对通用域外法研究方法，提供加拿大劳动法的官方文本直连、中文术语映射和可运行 MCP，作为专项关键备选。",
       "cautions": [
         "只覆盖 BC 省劳动法与加拿大联邦劳动法，不含其他省份、EI 或 CPP；不替代加拿大律师意见。",
         "法规文本依复制许可使用且不是官方版本，应以返回的官方链接和 current-to 日期复核。",
         "Claude Code 与 Windows Claude Desktop 有真实安装验证；其他宿主主要按公开配置文档适配，未逐一实机验收。",
+        "仓库当前不可访问",
         "GitHub 未识别许可证，复制、修改或分发前需另行核验",
         "GitHub 未识别许可证，但根 LICENSE 为 MIT；法规文本另受 BC King's Printer Licence 与联邦法律复制令约束。"
       ],
@@ -16359,11 +16410,13 @@
       "cautions": [
         "当前已核参数仅覆盖北京、上海的 2025/2026 四组坐标，其他地区和年度不得外推。",
         "工程测试验证计算实现与门禁，不证明输入事实、适用口径或正式金额结论正确。",
-        "本机当前主干 224 项通过，5 个 GUI/XLSX 用例因未安装可选组件跳过。"
+        "本机当前主干 224 项通过，5 个 GUI/XLSX 用例因未安装可选组件跳过。",
+        "仓库当前不可访问",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
       ],
       "legacy_category": "labor-family-personal",
       "scope": "core",
-      "recommendation": "indexed",
+      "recommendation": "retired",
       "relationships": [],
       "source_grade": "verified",
       "review": {
@@ -17070,6 +17123,2729 @@
           "tree_truncated": false
         }
       }
+    },
+    {
+      "id": "lj105183000/ContractGuard",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/lj105183000/ContractGuard",
+      "name": "合同哨兵 ContractGuard",
+      "scope": "core",
+      "kind": "app",
+      "primary_capability": "contracts",
+      "capabilities": [
+        "contracts"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "提取中文采购合同条款，逐项展示风险依据并允许人工决定是否采纳",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "可选模型 API、本机 OCR"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "提取中文采购合同条款，逐项展示风险依据并允许人工决定是否采纳。",
+      "cautions": [
+        "仓库许可文件标注 MIT。历史评测中模型建议误报较多，勿自动改约。合同快照保存在本机，使用云模型前须审查发送范围",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/lj105183000/ContractGuard/tree/35b93765dee84a6d9d5943509832255803bede05",
+          "https://github.com/lj105183000/ContractGuard/blob/35b93765dee84a6d9d5943509832255803bede05/README.md",
+          "https://github.com/lj105183000/ContractGuard/blob/35b93765dee84a6d9d5943509832255803bede05/LICENSE",
+          "GitHub checks SUCCESS · https://github.com/lj105183000/ContractGuard/commit/35b93765dee84a6d9d5943509832255803bede05/checks",
+          "GitHub Release · https://github.com/lj105183000/ContractGuard/releases/tag/v0.1.0"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 47,
+          "code_files": 176,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "contract-doc-ip"
+    },
+    {
+      "id": "liu-zongjin/apex-legal-os",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/liu-zongjin/apex-legal-os",
+      "name": "Stella 法律工作台",
+      "scope": "core",
+      "kind": "app",
+      "primary_capability": "law-firm-operations",
+      "capabilities": [
+        "law-firm-operations",
+        "legal-documents",
+        "starter-suites"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按案件管理文书、期限和办理记录，可接入办公及法院系统",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "可选模型、飞书和法院系统"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "按案件管理文书、期限和办理记录，可接入办公及法院系统。",
+      "cautions": [
+        "开启外部集成后案情可能出站，法院操作应逐项核准"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/liu-zongjin/apex-legal-os/tree/56285bd3d58ea9c535859a44660b03f7fe30d67d",
+          "https://github.com/liu-zongjin/apex-legal-os/blob/56285bd3d58ea9c535859a44660b03f7fe30d67d/README.md",
+          "GitHub checks SUCCESS · https://github.com/liu-zongjin/apex-legal-os/commit/56285bd3d58ea9c535859a44660b03f7fe30d67d/checks"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 411,
+          "code_files": 898,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "law-firm-mgmt"
+    },
+    {
+      "id": "Youchu-lawhub/commercial-arbitration-suite",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/Youchu-lawhub/commercial-arbitration-suite",
+      "name": "涉外商事仲裁套件",
+      "scope": "core",
+      "kind": "suite",
+      "primary_capability": "cross-border-arbitration",
+      "capabilities": [
+        "cross-border-arbitration",
+        "litigation"
+      ],
+      "jurisdictions": [
+        "prc",
+        "cross_border"
+      ],
+      "summary": "从仲裁条款、管辖异议、举证和庭审延伸至裁决后救济及跨境执行",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "从仲裁条款、管辖异议、举证和庭审延伸至裁决后救济及跨境执行。",
+      "cautions": [
+        "CC BY-NC 4.0 另附收费办案和组织内部使用授权，对外商业化须另获许可。逐案核对仲裁规则版本及原文",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/Youchu-lawhub/commercial-arbitration-suite/tree/d61074b6578222f1a2899c1021b467d30b4a28ff",
+          "https://github.com/Youchu-lawhub/commercial-arbitration-suite/blob/d61074b6578222f1a2899c1021b467d30b4a28ff/README.md",
+          "https://github.com/Youchu-lawhub/commercial-arbitration-suite/blob/d61074b6578222f1a2899c1021b467d30b4a28ff/LICENSE"
+        ],
+        "signals": {
+          "skill_files": 16,
+          "test_files": 0,
+          "code_files": 33,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "cross-border-arbitration"
+    },
+    {
+      "id": "AlexDou-Y/employment-terms-probation-verification",
+      "aliases": [
+        "AlexDou-Y/global-employment-terms-agent"
+      ],
+      "source": "github",
+      "url": "https://github.com/AlexDou-Y/employment-terms-probation-verification",
+      "name": "海外用工条款核验",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "cross-border-arbitration",
+      "capabilities": [
+        "cross-border-arbitration",
+        "labor-family"
+      ],
+      "jurisdictions": [
+        "cross_border"
+      ],
+      "summary": "按用工地核查固定期限、续签转换、试用期与解除条件，保留来源路径",
+      "setup": {
+        "mode": "install",
+        "difficulty": "account_required",
+        "services": [
+          "Codex 或模型 API"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "按用工地核查固定期限、续签转换、试用期与解除条件，保留来源路径。",
+      "cautions": [
+        "查询可能发给模型服务商，需复核当地规则与生效日期"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/AlexDou-Y/employment-terms-probation-verification/tree/5797252f905039ba33ce2efe54ccd8c336eb1b86",
+          "https://github.com/AlexDou-Y/employment-terms-probation-verification/blob/5797252f905039ba33ce2efe54ccd8c336eb1b86/README.md"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 9,
+          "code_files": 23,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "cross-border-arbitration"
+    },
+    {
+      "id": "xujian519/sati",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/xujian519/sati",
+      "name": "Sati 专利工作台",
+      "scope": "core",
+      "kind": "app",
+      "primary_capability": "ip-competition",
+      "capabilities": [
+        "ip-competition"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "对照权利要求逐项整理检索结果，辅助专利起草、侵权、无效和自由实施分析",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "模型及专利检索服务"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "对照权利要求逐项整理检索结果，辅助专利起草、侵权、无效和自由实施分析。",
+      "cautions": [
+        "知识库与检索源须另核，未公开技术资料接入外部服务前须获授权。许可见 AGPL-3.0 及上游说明",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/xujian519/sati/tree/10c3cd689a470c1a535e6531550bdae78be3c8b3",
+          "https://github.com/xujian519/sati/blob/10c3cd689a470c1a535e6531550bdae78be3c8b3/README.md",
+          "https://github.com/xujian519/sati/blob/10c3cd689a470c1a535e6531550bdae78be3c8b3/LICENSE",
+          "GitHub checks SUCCESS · https://github.com/xujian519/sati/commit/10c3cd689a470c1a535e6531550bdae78be3c8b3/checks",
+          "GitHub Release · https://github.com/xujian519/sati/releases/tag/v0.5.1"
+        ],
+        "signals": {
+          "skill_files": 242,
+          "test_files": 1014,
+          "code_files": 3139,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "contract-doc-ip"
+    },
+    {
+      "id": "whatcccup/cece_legal_skills",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/whatcccup/cece_legal_skills",
+      "name": "Cece 合同脱敏",
+      "scope": "core",
+      "kind": "app",
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance",
+        "contracts"
+      ],
+      "jurisdictions": [
+        "general"
+      ],
+      "summary": "离线识别合同敏感字段，替换后可按映射表恢复原文",
+      "setup": {
+        "mode": "install",
+        "difficulty": "ready",
+        "services": []
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "离线识别合同敏感字段，替换后可按映射表恢复原文。",
+      "cautions": [
+        "明文映射表含原始信息，应分开保管。识别结果须逐项检查"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/whatcccup/cece_legal_skills/tree/3c9e1ff74b431228f2911736aa69263ad3da2790",
+          "https://github.com/whatcccup/cece_legal_skills/blob/3c9e1ff74b431228f2911736aa69263ad3da2790/README.md",
+          "GitHub Release · https://github.com/whatcccup/cece_legal_skills/releases/tag/v1.4.1"
+        ],
+        "signals": {
+          "skill_files": 26,
+          "test_files": 12,
+          "code_files": 25,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "data-compliance"
+    },
+    {
+      "id": "beerbottle90/arthurlegal-mcp",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/beerbottle90/arthurlegal-mcp",
+      "name": "Arthur MCP",
+      "scope": "core",
+      "kind": "mcp",
+      "primary_capability": "cross-border-arbitration",
+      "capabilities": [
+        "cross-border-arbitration",
+        "legal-research"
+      ],
+      "jurisdictions": [
+        "cross_border"
+      ],
+      "summary": "通过统一接口检索法国、德国、美国等法域及欧洲人权法院的资料",
+      "setup": {
+        "mode": "config",
+        "difficulty": "technical",
+        "services": [
+          "托管 MCP、各法域数据源"
+        ]
+      },
+      "data_path": "external_api",
+      "recommendation": "indexed",
+      "selection_reason": "通过统一接口检索法国、德国、美国等法域及欧洲人权法院的资料。",
+      "cautions": [
+        "不同入口可用工具不同，查询会传至外部服务，须核对来源及使用条件"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/beerbottle90/arthurlegal-mcp/tree/b25a31cca388abd0a55fe5f6539f0d08c854c37b",
+          "https://github.com/beerbottle90/arthurlegal-mcp/blob/b25a31cca388abd0a55fe5f6539f0d08c854c37b/README.md",
+          "GitHub checks SUCCESS · https://github.com/beerbottle90/arthurlegal-mcp/commit/b25a31cca388abd0a55fe5f6539f0d08c854c37b/checks"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 250,
+          "code_files": 372,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "cross-border-arbitration"
+    },
+    {
+      "id": "QAyong/XTLaw",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/QAyong/XTLaw",
+      "name": "XTLaw",
+      "scope": "core",
+      "kind": "app",
+      "primary_capability": "starter-suites",
+      "capabilities": [
+        "starter-suites",
+        "legal-documents",
+        "legal-research"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "并排处理法律检索、对话与 Office 文档，可配置只读检索工具",
+      "setup": {
+        "mode": "install",
+        "difficulty": "account_required",
+        "services": [
+          "自选模型、可选北大法宝等 MCP"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "并排处理法律检索、对话与 Office 文档，可配置只读检索工具。",
+      "cautions": [
+        "模型和检索平台可能收到材料，部分连接需要单独账号及额度",
+        "Fork：上游为 useLexora/Lexora"
+      ],
+      "relationships": [
+        {
+          "type": "fork_of",
+          "target": "useLexora/Lexora",
+          "evidence": "GitHub repository metadata."
+        }
+      ],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/QAyong/XTLaw/tree/cec1e419ef4d6a3eb3c41713daa04311ede14a40",
+          "https://github.com/QAyong/XTLaw/blob/cec1e419ef4d6a3eb3c41713daa04311ede14a40/README.md",
+          "GitHub checks SUCCESS · https://github.com/QAyong/XTLaw/commit/cec1e419ef4d6a3eb3c41713daa04311ede14a40/checks",
+          "GitHub Release · https://github.com/QAyong/XTLaw/releases/tag/xtlaw-v0.7.2"
+        ],
+        "signals": {
+          "skill_files": 6,
+          "test_files": 1119,
+          "code_files": 4352,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "skill-suite"
+    },
+    {
+      "id": "pansong-law/hengzhang-open",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/pansong-law/hengzhang-open",
+      "name": "衡账",
+      "scope": "core",
+      "kind": "app",
+      "primary_capability": "law-firm-operations",
+      "capabilities": [
+        "law-firm-operations"
+      ],
+      "jurisdictions": [
+        "general"
+      ],
+      "summary": "本机跟踪案件、律师费、开票到账和顾问续签，可导入导出台账",
+      "setup": {
+        "mode": "install",
+        "difficulty": "ready",
+        "services": [
+          "macOS、可选模型 API"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "本机跟踪案件、律师费、开票到账和顾问续签，可导入导出台账。",
+      "cautions": [
+        "MIT 附 Commons Clause，限制转售及主要依托本软件收费。启用模型提取时合同文本可能外发",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/pansong-law/hengzhang-open/tree/61d19738a01c8f546d55abf8069ab5406867f82d",
+          "https://github.com/pansong-law/hengzhang-open/blob/61d19738a01c8f546d55abf8069ab5406867f82d/README.md",
+          "https://github.com/pansong-law/hengzhang-open/blob/61d19738a01c8f546d55abf8069ab5406867f82d/LICENSE",
+          "GitHub Release · https://github.com/pansong-law/hengzhang-open/releases/tag/v1.6.2"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 0,
+          "code_files": 22,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "law-firm-mgmt"
+    },
+    {
+      "id": "wusuozhang/civil-claim-basis-review",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/wusuozhang/civil-claim-basis-review",
+      "name": "民事请求权基础检视",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "将事实、请求权、抗辩和证据逐项关联，用脚本检查分析报告有无漏项",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主、Python"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "将事实、请求权、抗辩和证据逐项关联，用脚本检查分析报告有无漏项。",
+      "cautions": [
+        "结构校验通过仍需回查事实原件和法源"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、SKILL.md 与文件树。",
+          "https://github.com/wusuozhang/civil-claim-basis-review/tree/1a2494a0d1efb9862ce68f5626c8aa7250e6487e",
+          "https://github.com/wusuozhang/civil-claim-basis-review/blob/1a2494a0d1efb9862ce68f5626c8aa7250e6487e/SKILL.md"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 9,
+          "code_files": 3,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "criminal-admin-exec"
+    },
+    {
+      "id": "l252916991-cyber/law-review-local",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/l252916991-cyber/law-review-local",
+      "name": "LexVault 卷宗阅卷",
+      "scope": "core",
+      "kind": "app",
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation",
+        "legal-research"
+      ],
+      "jurisdictions": [
+        "general"
+      ],
+      "summary": "按页检索卷宗并回到原文，保留证据审批、利益冲突检查和审计记录",
+      "setup": {
+        "mode": "self_host",
+        "difficulty": "technical",
+        "services": [
+          "自建服务、数据库及自选模型"
+        ]
+      },
+      "data_path": "self_hosted",
+      "recommendation": "indexed",
+      "selection_reason": "按页检索卷宗并回到原文，保留证据审批、利益冲突检查和审计记录。",
+      "cautions": [
+        "需自行配置语料、访问隔离和模型，接入外部模型前核对材料范围"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/l252916991-cyber/law-review-local/tree/a962ac9a700952934ba2ca680f2f62f656842370",
+          "https://github.com/l252916991-cyber/law-review-local/blob/a962ac9a700952934ba2ca680f2f62f656842370/README.md",
+          "GitHub checks SUCCESS · https://github.com/l252916991-cyber/law-review-local/commit/a962ac9a700952934ba2ca680f2f62f656842370/checks",
+          "GitHub Release · https://github.com/l252916991-cyber/law-review-local/releases/tag/v0.3.0"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 151,
+          "code_files": 372,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "criminal-admin-exec"
+    },
+    {
+      "id": "kennywu411-dev/laborcheck",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/kennywu411-dev/laborcheck",
+      "name": "Laborcheck",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "labor-family",
+      "capabilities": [
+        "labor-family",
+        "contracts"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "用规则核对录用条件、劳动合同和薪酬计算，附模型评测题集",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "用规则核对录用条件、劳动合同和薪酬计算，附模型评测题集。",
+      "cautions": [
+        "地方参数按地区和年度维护，复算前核对适用城市及期间"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/kennywu411-dev/laborcheck/tree/2ade9a4c03ac2cc71a402f262ef1b07804ee54b1",
+          "https://github.com/kennywu411-dev/laborcheck/blob/2ade9a4c03ac2cc71a402f262ef1b07804ee54b1/README.md",
+          "GitHub checks SUCCESS · https://github.com/kennywu411-dev/laborcheck/commit/2ade9a4c03ac2cc71a402f262ef1b07804ee54b1/checks",
+          "GitHub Release · https://github.com/kennywu411-dev/laborcheck/releases/tag/v0.1.0"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 5,
+          "code_files": 30,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "labor-family-personal"
+    },
+    {
+      "id": "yizhi-shi/loan_recovery_skills",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/yizhi-shi/loan_recovery_skills",
+      "name": "民间借贷追偿",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "梳理借贷证据、时效、管辖、保全与执行，按利率表辅助计算利息",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主、Python"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "梳理借贷证据、时效、管辖、保全与执行，按利率表辅助计算利息。",
+      "cautions": [
+        "核对实际交付和还款记录，更新 LPR 表后再复算"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/yizhi-shi/loan_recovery_skills/tree/8a8f3aa5c6d3bae574a399f426993871bbfbe006",
+          "https://github.com/yizhi-shi/loan_recovery_skills/blob/8a8f3aa5c6d3bae574a399f426993871bbfbe006/README.md"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 1,
+          "code_files": 2,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "criminal-admin-exec"
+    },
+    {
+      "id": "kennywu411-dev/contract-review-agent",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/kennywu411-dev/contract-review-agent",
+      "name": "采购合同审查 Agent",
+      "scope": "core",
+      "kind": "app",
+      "primary_capability": "contracts",
+      "capabilities": [
+        "contracts"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "将采购条款与法源、示范文本逐项对照，用公式估算潜在损失",
+      "setup": {
+        "mode": "install",
+        "difficulty": "account_required",
+        "services": [
+          "模型 API、本地检索模型"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "将采购条款与法源、示范文本逐项对照，用公式估算潜在损失。",
+      "cautions": [
+        "全文可能发给模型且本机保留运行记录，限获授权环境。误报和金额假设须人工复核"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/kennywu411-dev/contract-review-agent/tree/3f6a675efaf80a1190588dd55db653385fa62a73",
+          "https://github.com/kennywu411-dev/contract-review-agent/blob/3f6a675efaf80a1190588dd55db653385fa62a73/README.md",
+          "GitHub checks SUCCESS · https://github.com/kennywu411-dev/contract-review-agent/commit/3f6a675efaf80a1190588dd55db653385fa62a73/checks",
+          "GitHub Release · https://github.com/kennywu411-dev/contract-review-agent/releases/tag/v1.0.0"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 54,
+          "code_files": 164,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "contract-doc-ip"
+    },
+    {
+      "id": "SinHom/trademark-review",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/SinHom/trademark-review",
+      "name": "中文文字商标初筛",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "ip-competition",
+      "capabilities": [
+        "ip-competition"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按文字、地名、类别和通用名称筛查禁用标志与显著性问题",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "可选在先商标数据源"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "按文字、地名、类别和通用名称筛查禁用标志与显著性问题。",
+      "cautions": [
+        "仓库许可文件标注 MIT。未接数据源时未做在先近似检索，估算值不能作为注册成功率",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/SinHom/trademark-review/tree/de5af574ccb77fc1c0b71b5adcbc5cd3cd3e1e4a",
+          "https://github.com/SinHom/trademark-review/blob/de5af574ccb77fc1c0b71b5adcbc5cd3cd3e1e4a/README.md",
+          "https://github.com/SinHom/trademark-review/blob/de5af574ccb77fc1c0b71b5adcbc5cd3cd3e1e4a/LICENSE",
+          "GitHub checks SUCCESS · https://github.com/SinHom/trademark-review/commit/de5af574ccb77fc1c0b71b5adcbc5cd3cd3e1e4a/checks",
+          "GitHub Release · https://github.com/SinHom/trademark-review/releases/tag/v1.3.5"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 1,
+          "code_files": 9,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "contract-doc-ip"
+    },
+    {
+      "id": "XJHwxjb/lawyer-svg-kit",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/XJHwxjb/lawyer-svg-kit",
+      "name": "律师科普视频素材库",
+      "scope": "adjacent",
+      "kind": "skill",
+      "primary_capability": "adjacent-resources",
+      "capabilities": [
+        "adjacent-resources"
+      ],
+      "jurisdictions": [
+        "general"
+      ],
+      "summary": "用法律人物、图标和动作素材制作横竖屏普法视频",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "本地渲染工具"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "用法律人物、图标和动作素材制作横竖屏普法视频。",
+      "cautions": [
+        "实拍素材须核对肖像和使用授权，输出前检查遮挡和字幕位置"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/XJHwxjb/lawyer-svg-kit/tree/833f00866c8fd87af19afb6e7310f32af3c1834f",
+          "https://github.com/XJHwxjb/lawyer-svg-kit/blob/833f00866c8fd87af19afb6e7310f32af3c1834f/README.md"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 0,
+          "code_files": 14,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "media-ip"
+    },
+    {
+      "id": "wheelcog778/legal-defense-multi-agent",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/wheelcog778/legal-defense-multi-agent",
+      "name": "行政处罚申辩工作流",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "分工核查处罚依据、不利类案和规范冲突，组织申辩、复议及诉讼理由",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "自动流程依赖 Hermes"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "分工核查处罚依据、不利类案和规范冲突，组织申辩、复议及诉讼理由。",
+      "cautions": [
+        "手册可单独使用，自动生成的引用仍需逐条回查"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/wheelcog778/legal-defense-multi-agent/tree/bf22cf23ec0a3b7339d37115c287572b4590d47b",
+          "https://github.com/wheelcog778/legal-defense-multi-agent/blob/bf22cf23ec0a3b7339d37115c287572b4590d47b/README.md",
+          "GitHub Release · https://github.com/wheelcog778/legal-defense-multi-agent/releases/tag/v1.9.1"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 0,
+          "code_files": 5,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "criminal-admin-exec"
+    },
+    {
+      "id": "toprakkara/open-surgeon",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/toprakkara/open-surgeon",
+      "name": "Open Surgeon",
+      "scope": "support",
+      "kind": "model",
+      "primary_capability": "datasets-models",
+      "capabilities": [
+        "datasets-models",
+        "contracts"
+      ],
+      "jurisdictions": [
+        "cross_border"
+      ],
+      "summary": "用英文合同修改样本评测一次修订是否超出必要范围",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "本地模型推理环境"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "用英文合同修改样本评测一次修订是否超出必要范围。",
+      "cautions": [
+        "代码 MIT，衍生数据 CC BY 4.0。英文标注结果不能外推至中文合同，27B 模型对硬件要求高"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/toprakkara/open-surgeon/tree/3536fcb38e6951e3b3cd40875d7913bdf6c5a5c3",
+          "https://github.com/toprakkara/open-surgeon/blob/3536fcb38e6951e3b3cd40875d7913bdf6c5a5c3/README.md"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 4,
+          "code_files": 29,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "dataset-infra"
+    },
+    {
+      "id": "The-Data-Galaxy/translate-legal-contracts",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/The-Data-Galaxy/translate-legal-contracts",
+      "name": "合同中英对照翻译",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "cross-border-arbitration",
+      "capabilities": [
+        "cross-border-arbitration",
+        "contracts",
+        "legal-documents"
+      ],
+      "jurisdictions": [
+        "cross_border"
+      ],
+      "summary": "逐条生成中英对照 Word 文件，检查编号、表格和页码域是否保留",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主、DOCX 渲染工具"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "逐条生成中英对照 Word 文件，检查编号、表格和页码域是否保留。",
+      "cautions": [
+        "自 v0.1.2 起代码 Apache-2.0，文档和技能等 CC BY 4.0。译文效力与交叉引用须逐项核对",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/The-Data-Galaxy/translate-legal-contracts/tree/2cdfdce370bc753ce9baae2f072ad8cead9b27fe",
+          "https://github.com/The-Data-Galaxy/translate-legal-contracts/blob/2cdfdce370bc753ce9baae2f072ad8cead9b27fe/README.md",
+          "https://github.com/The-Data-Galaxy/translate-legal-contracts/blob/2cdfdce370bc753ce9baae2f072ad8cead9b27fe/LICENSE",
+          "GitHub Release · https://github.com/The-Data-Galaxy/translate-legal-contracts/releases/tag/v0.1.4"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 5,
+          "code_files": 10,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "cross-border-arbitration"
+    },
+    {
+      "id": "mazihua-lgtm/wenlv",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/mazihua-lgtm/wenlv",
+      "name": "问律",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation",
+        "legal-research"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按请求要件追问事实、估算时效，并联网复核引用条文",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python、国家法律法规数据库"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "按请求要件追问事实、估算时效，并联网复核引用条文。",
+      "cautions": [
+        "仅覆盖部分请求类型，起算日由用户提供，法源无法获取时应转人工"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/mazihua-lgtm/wenlv/tree/0db5de4aefb32f296f9f0663165e2874ce00cdda",
+          "https://github.com/mazihua-lgtm/wenlv/blob/0db5de4aefb32f296f9f0663165e2874ce00cdda/README.md",
+          "GitHub checks SUCCESS · https://github.com/mazihua-lgtm/wenlv/commit/0db5de4aefb32f296f9f0663165e2874ce00cdda/checks",
+          "GitHub Release · https://github.com/mazihua-lgtm/wenlv/releases/tag/v0.2.0"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 10,
+          "code_files": 29,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "criminal-admin-exec"
+    },
+    {
+      "id": "137330246/legal-tender-radar",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/137330246/legal-tender-radar",
+      "name": "法律服务招标雷达",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "law-firm-operations",
+      "capabilities": [
+        "law-firm-operations"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按省筛选法律服务招标公告，记录翻页失败与检索遗漏",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "公开招标平台、可选推送渠道"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "按省筛选法律服务招标公告，记录翻页失败与检索遗漏。",
+      "cautions": [
+        "各省覆盖不齐。初审有一项 macOS 启动测试失败，重要项目须回查采购平台"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/137330246/legal-tender-radar/tree/b1291bd9226ec720346c161d8f3838c3fa23927a",
+          "https://github.com/137330246/legal-tender-radar/blob/b1291bd9226ec720346c161d8f3838c3fa23927a/README.md"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 5,
+          "code_files": 16,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "law-firm-mgmt"
+    },
+    {
+      "id": "lexifina/china-law",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/lexifina/china-law",
+      "name": "中国法规版本历史",
+      "scope": "core",
+      "kind": "dataset",
+      "primary_capability": "legal-research",
+      "capabilities": [
+        "legal-research",
+        "datasets-models"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按生效日组织法规条文与修订记录，便于比较历史版本",
+      "setup": {
+        "mode": "reference",
+        "difficulty": "reference",
+        "services": [
+          "Git"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "按生效日组织法规条文与修订记录，便于比较历史版本。",
+      "cautions": [
+        "作者说明采集已于 2026 年 11 月 21 日暂停。自有结构和工具按 CC0 提供，法规覆盖及来源另查",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树（GitHub 返回的目录树不完整）。",
+          "https://github.com/lexifina/china-law/tree/bf1839aec685098259e5c93569ad2a18651d14b8",
+          "https://github.com/lexifina/china-law/blob/bf1839aec685098259e5c93569ad2a18651d14b8/README.md",
+          "https://github.com/lexifina/china-law/blob/bf1839aec685098259e5c93569ad2a18651d14b8/LICENSE"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 0,
+          "code_files": 8,
+          "tree_truncated": true
+        }
+      },
+      "legacy_category": "retrieval-mcp"
+    },
+    {
+      "id": "wasabihu/vericorpus",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/wasabihu/vericorpus",
+      "name": "VeriCorpus",
+      "scope": "support",
+      "kind": "tool",
+      "primary_capability": "datasets-models",
+      "capabilities": [
+        "datasets-models",
+        "legal-research"
+      ],
+      "jurisdictions": [
+        "cross_border"
+      ],
+      "summary": "记录语料来源和许可，重建 PDF 表格并评测中英双语检索",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python、可选 PyMuPDF"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "记录语料来源和许可，重建 PDF 表格并评测中英双语检索。",
+      "cautions": [
+        "可选 PyMuPDF 另受 AGPL 约束，公开样本结果不能代表真实案卷表现"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/wasabihu/vericorpus/tree/8e4c8d9bef0c0edb797fba61f4697443ff3c3c09",
+          "https://github.com/wasabihu/vericorpus/blob/8e4c8d9bef0c0edb797fba61f4697443ff3c3c09/README.md",
+          "GitHub checks SUCCESS · https://github.com/wasabihu/vericorpus/commit/8e4c8d9bef0c0edb797fba61f4697443ff3c3c09/checks",
+          "GitHub Release · https://github.com/wasabihu/vericorpus/releases/tag/v0.1.0"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 14,
+          "code_files": 30,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "dataset-infra"
+    },
+    {
+      "id": "MasterBenC/commercial-lawyer-julie",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/MasterBenC/commercial-lawyer-julie",
+      "name": "商业律师 Julie",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "starter-suites",
+      "capabilities": [
+        "starter-suites",
+        "contracts"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "为小型经营团队梳理报价、履约变更、验收、开票与收款证据",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主、可选本地知识库"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "为小型经营团队梳理报价、履约变更、验收、开票与收款证据。",
+      "cautions": [
+        "内部知识库资料须与有效法源区分，挂载前限定可读目录"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/MasterBenC/commercial-lawyer-julie/tree/b93adcd9e5e9251b0cb8851fb98e811387ac713e",
+          "https://github.com/MasterBenC/commercial-lawyer-julie/blob/b93adcd9e5e9251b0cb8851fb98e811387ac713e/README.md",
+          "GitHub checks SUCCESS · https://github.com/MasterBenC/commercial-lawyer-julie/commit/b93adcd9e5e9251b0cb8851fb98e811387ac713e/checks",
+          "GitHub Release · https://github.com/MasterBenC/commercial-lawyer-julie/releases/tag/v0.2.0"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 7,
+          "code_files": 0,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "skill-suite"
+    },
+    {
+      "id": "fangwenhe/china-trademark-toolkit",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/fangwenhe/china-trademark-toolkit",
+      "name": "中国商标申请工具箱",
+      "scope": "core",
+      "kind": "resource",
+      "primary_capability": "ip-competition",
+      "capabilities": [
+        "ip-competition",
+        "cross-border-arbitration"
+      ],
+      "jurisdictions": [
+        "prc",
+        "cross_border"
+      ],
+      "summary": "为境外申请人提供中英类别表、申请材料模板及费用试算",
+      "setup": {
+        "mode": "reference",
+        "difficulty": "ready",
+        "services": [
+          "浏览器"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "为境外申请人提供中英类别表、申请材料模板及费用试算。",
+      "cautions": [
+        "代码 MIT，文字与数据 CC BY 4.0。申请时核查当期收费和代理要求",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/fangwenhe/china-trademark-toolkit/tree/f88108e028d34096108a091b89f659a94087379b",
+          "https://github.com/fangwenhe/china-trademark-toolkit/blob/f88108e028d34096108a091b89f659a94087379b/README.md",
+          "https://github.com/fangwenhe/china-trademark-toolkit/blob/f88108e028d34096108a091b89f659a94087379b/LICENSE"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 0,
+          "code_files": 0,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "contract-doc-ip"
+    },
+    {
+      "id": "AIExcel1949/excel1949-cn-legal-skills",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/AIExcel1949/excel1949-cn-legal-skills",
+      "name": "Excel1949 中国法律专家团",
+      "scope": "core",
+      "kind": "suite",
+      "primary_capability": "starter-suites",
+      "capabilities": [
+        "starter-suites",
+        "contracts",
+        "litigation",
+        "data-compliance"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按角色分派合同、诉讼、尽调与合规任务，提供期限计算和终检模块",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "Claude Code、Codex 等宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "按角色分派合同、诉讼、尽调与合规任务，提供期限计算和终检模块。",
+      "cautions": [
+        "部分模块做过工程测试，模板和法律口径仍须逐项核验"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/AIExcel1949/excel1949-cn-legal-skills/tree/5535debbd5e0ec03383e4588636fce32b5c2528a",
+          "https://github.com/AIExcel1949/excel1949-cn-legal-skills/blob/5535debbd5e0ec03383e4588636fce32b5c2528a/README.md"
+        ],
+        "signals": {
+          "skill_files": 40,
+          "test_files": 44,
+          "code_files": 144,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "skill-suite"
+    },
+    {
+      "id": "qwertyzhu/cn-lawyer-ai-toolbox",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/qwertyzhu/cn-lawyer-ai-toolbox",
+      "name": "中国律师 AI 工具箱",
+      "scope": "core",
+      "kind": "app",
+      "primary_capability": "starter-suites",
+      "capabilities": [
+        "starter-suites",
+        "legal-documents",
+        "litigation",
+        "legal-research"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "将诉辩示范文本、费用计算、离线法规、脱敏和证据 PDF 工具集中到浏览器",
+      "setup": {
+        "mode": "reference",
+        "difficulty": "ready",
+        "services": [
+          "浏览器、可选模型 API"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "将诉辩示范文本、费用计算、离线法规、脱敏和证据 PDF 工具集中到浏览器。",
+      "cautions": [
+        "离线法源须检查版本，使用自带密钥调用模型时内容可出站"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/qwertyzhu/cn-lawyer-ai-toolbox/tree/832441177bed0ea909962da4de8440c69fc28619",
+          "https://github.com/qwertyzhu/cn-lawyer-ai-toolbox/blob/832441177bed0ea909962da4de8440c69fc28619/README.md",
+          "GitHub checks SUCCESS · https://github.com/qwertyzhu/cn-lawyer-ai-toolbox/commit/832441177bed0ea909962da4de8440c69fc28619/checks",
+          "GitHub Release · https://github.com/qwertyzhu/cn-lawyer-ai-toolbox/releases/tag/v1.10.0"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 3,
+          "code_files": 72,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "skill-suite"
+    },
+    {
+      "id": "ly15056076670/legal-voice-studio",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/ly15056076670/legal-voice-studio",
+      "name": "律师文风工坊",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "legal-documents",
+      "capabilities": [
+        "legal-documents"
+      ],
+      "jurisdictions": [
+        "general"
+      ],
+      "summary": "从审定稿归纳团队行文习惯，分团队导出可复用写作规则",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "Python、兼容的 Agent 宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "从审定稿归纳团队行文习惯，分团队导出可复用写作规则。",
+      "cautions": [
+        "先对样稿脱敏，再检查导出内容有无残留案情"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/ly15056076670/legal-voice-studio/tree/dd4e7d631e4874ceab989b7af8f86b81ababe689",
+          "https://github.com/ly15056076670/legal-voice-studio/blob/dd4e7d631e4874ceab989b7af8f86b81ababe689/README.md"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 1,
+          "code_files": 3,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "contract-doc-ip"
+    },
+    {
+      "id": "windstudio/arbibuddy",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/windstudio/arbibuddy",
+      "name": "ArbiBuddy",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "labor-family",
+      "capabilities": [
+        "labor-family",
+        "litigation",
+        "legal-documents"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按劳动者主张组织事实与证据，辅助测算金额并生成仲裁文书",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "Codex、Claude Code 等宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "按劳动者主张组织事实与证据，辅助测算金额并生成仲裁文书。",
+      "cautions": [
+        "安装分支与源码版本须对应，地方标准和工资基数须另核"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/windstudio/arbibuddy/tree/25f4c8ea28dbfb333deab6ddea223fae51189f0d",
+          "https://github.com/windstudio/arbibuddy/blob/25f4c8ea28dbfb333deab6ddea223fae51189f0d/README.md",
+          "GitHub Release · https://github.com/windstudio/arbibuddy/releases/tag/v1.2.15"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 0,
+          "code_files": 37,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "labor-family-personal"
+    },
+    {
+      "id": "yuluo554/clauseproof",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/yuluo554/clauseproof",
+      "name": "Clauseproof",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "用可回溯的规则检查合规条件，支持医疗广告等专项筛查",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "用可回溯的规则检查合规条件，支持医疗广告等专项筛查。",
+      "cautions": [
+        "仓库许可文件标注 MIT。各模块入口和发行版本不同，须核对启用的规则与法源日期",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/yuluo554/clauseproof/tree/dd467ad1ac2baf55888c0a01c1fe61aaccb71136",
+          "https://github.com/yuluo554/clauseproof/blob/dd467ad1ac2baf55888c0a01c1fe61aaccb71136/README.md",
+          "https://github.com/yuluo554/clauseproof/blob/dd467ad1ac2baf55888c0a01c1fe61aaccb71136/LICENSE",
+          "GitHub checks SUCCESS · https://github.com/yuluo554/clauseproof/commit/dd467ad1ac2baf55888c0a01c1fe61aaccb71136/checks",
+          "GitHub Release · https://github.com/yuluo554/clauseproof/releases/tag/v0.1.2"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 34,
+          "code_files": 200,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "data-compliance"
+    },
+    {
+      "id": "BeiAnBang/anxiaobei",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/BeiAnBang/anxiaobei",
+      "name": "案小备",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "区分算法备案、生成式 AI 备案与登记，整理材料并检查缺件",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "本地命令行、可选 Agent 宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "区分算法备案、生成式 AI 备案与登记，整理材料并检查缺件。",
+      "cautions": [
+        "代码 Apache-2.0，规则、文档、模板和示例 CC BY-SA 4.0。提交前按属地要求核对",
+        "GitHub 未识别许可证，复制、修改或分发前需另行核验"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/BeiAnBang/anxiaobei/tree/1315de0865b685eb5ca46bfe730afa977b96b926",
+          "https://github.com/BeiAnBang/anxiaobei/blob/1315de0865b685eb5ca46bfe730afa977b96b926/README.md",
+          "https://github.com/BeiAnBang/anxiaobei/blob/1315de0865b685eb5ca46bfe730afa977b96b926/LICENSE"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 9,
+          "code_files": 28,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "data-compliance"
+    },
+    {
+      "id": "giao-123-sun/treelaw-guides",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/giao-123-sun/treelaw-guides",
+      "name": "Treelaw 法律指引库",
+      "scope": "core",
+      "kind": "dataset",
+      "primary_capability": "legal-research",
+      "capabilities": [
+        "legal-research"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按来源页、文件状态和附件定位法律指引、案例与官方文件",
+      "setup": {
+        "mode": "reference",
+        "difficulty": "reference",
+        "services": [
+          "浏览器"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "按来源页、文件状态和附件定位法律指引、案例与官方文件。",
+      "cautions": [
+        "Apache-2.0 适用于代码和元数据，附件权利另核。引用前回看发布机关原文"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/giao-123-sun/treelaw-guides/tree/1921572c8ef8fd523f44c3e589e4f2586cfde5ca",
+          "https://github.com/giao-123-sun/treelaw-guides/blob/1921572c8ef8fd523f44c3e589e4f2586cfde5ca/README.md",
+          "GitHub checks SUCCESS · https://github.com/giao-123-sun/treelaw-guides/commit/1921572c8ef8fd523f44c3e589e4f2586cfde5ca/checks"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 0,
+          "code_files": 0,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "retrieval-mcp"
+    },
+    {
+      "id": "aliceyzy101369-maker/legal-redact",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/aliceyzy101369-maker/legal-redact",
+      "name": "法律文书脱敏与还原",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance",
+        "legal-documents"
+      ],
+      "jurisdictions": [
+        "general"
+      ],
+      "summary": "本地处理 Word、PDF、图片和文本，按映射表还原敏感信息",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "系统 OCR"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "本地处理 Word、PDF、图片和文本，按映射表还原敏感信息。",
+      "cautions": [
+        "映射表含明文，须与脱敏件分开保存。扫描页需复查漏识别"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/aliceyzy101369-maker/legal-redact/tree/ae20d2e59aef90334b2fcd71197231576d43177d",
+          "https://github.com/aliceyzy101369-maker/legal-redact/blob/ae20d2e59aef90334b2fcd71197231576d43177d/README.md",
+          "GitHub Release · https://github.com/aliceyzy101369-maker/legal-redact/releases/tag/v1.3.0"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 7,
+          "code_files": 67,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "data-compliance"
+    },
+    {
+      "id": "guoy0701/cpsc-efile-cn",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/guoy0701/cpsc-efile-cn",
+      "name": "CPSC 电子申报转换",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "cross-border-arbitration",
+      "capabilities": [
+        "cross-border-arbitration"
+      ],
+      "jurisdictions": [
+        "prc",
+        "cross_border"
+      ],
+      "summary": "将中国工厂产品资料转为美国 CPSC 申报 CSV，逐格检查代码、日期和字段长度",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "将中国工厂产品资料转为美国 CPSC 申报 CSV，逐格检查代码、日期和字段长度。",
+      "cautions": [
+        "转换不包含提交，须核对当期模板及产品证书原件"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/guoy0701/cpsc-efile-cn/tree/a027b17086478e314eb053f5a47f75f61525d75e",
+          "https://github.com/guoy0701/cpsc-efile-cn/blob/a027b17086478e314eb053f5a47f75f61525d75e/README.md"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 0,
+          "code_files": 4,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "cross-border-arbitration"
+    },
+    {
+      "id": "RHGoodway/legal-proofread",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/RHGoodway/legal-proofread",
+      "name": "英文法律文书校对",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "legal-documents",
+      "capabilities": [
+        "legal-documents",
+        "cross-border-arbitration"
+      ],
+      "jurisdictions": [
+        "cross_border"
+      ],
+      "summary": "检查英文法律文书全文并定位问题，可在 Windows Word 中生成批注和修订",
+      "setup": {
+        "mode": "install",
+        "difficulty": "account_required",
+        "services": [
+          "付费 Claude Code Workflow、可选 Windows Word"
+        ]
+      },
+      "data_path": "external_api",
+      "recommendation": "indexed",
+      "selection_reason": "检查英文法律文书全文并定位问题，可在 Windows Word 中生成批注和修订。",
+      "cautions": [
+        "正文会发往 Claude，使用前须确认授权和费用"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/RHGoodway/legal-proofread/tree/319839b68a72dc515543fd2dcb56171128c9cceb",
+          "https://github.com/RHGoodway/legal-proofread/blob/319839b68a72dc515543fd2dcb56171128c9cceb/README.md"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 9,
+          "code_files": 18,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "contract-doc-ip"
+    },
+    {
+      "id": "Bigchaozi/ClaimFlow-Agent",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/Bigchaozi/ClaimFlow-Agent",
+      "name": "诉序 ClaimFlow",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation",
+        "legal-documents"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按原告诉请核对民事立案材料、复算金额并生成起诉状和附件",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主、Word 生成工具"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "按原告诉请核对民事立案材料、复算金额并生成起诉状和附件。",
+      "cautions": [
+        "动态标准须联网复核，提交前逐项核对当地立案要求及证据原件"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/Bigchaozi/ClaimFlow-Agent/tree/4485a7816d11960b9d77bc0d06e7018af73e0de9",
+          "https://github.com/Bigchaozi/ClaimFlow-Agent/blob/4485a7816d11960b9d77bc0d06e7018af73e0de9/README.md"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 1,
+          "code_files": 5,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "criminal-admin-exec"
+    },
+    {
+      "id": "panzehui-gh/short-drama-ip-guard",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/panzehui-gh/short-drama-ip-guard",
+      "name": "短剧出海权利核查",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "ip-competition",
+      "capabilities": [
+        "ip-competition",
+        "cross-border-arbitration"
+      ],
+      "jurisdictions": [
+        "prc",
+        "cross_border"
+      ],
+      "summary": "从改编来源到人物肖像、声音和音乐，按发布环节核对授权范围",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "从改编来源到人物肖像、声音和音乐，按发布环节核对授权范围。",
+      "cautions": [
+        "需回看原授权文件，并逐一核对发行地规则和平台条款"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/panzehui-gh/short-drama-ip-guard/tree/34da4fb10b48e386ba400d80936c11c6ea2cb911",
+          "https://github.com/panzehui-gh/short-drama-ip-guard/blob/34da4fb10b48e386ba400d80936c11c6ea2cb911/README.md"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 1,
+          "code_files": 2,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "contract-doc-ip"
+    },
+    {
+      "id": "liuhange789/dsh-employment-ledger",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/liuhange789/dsh-employment-ledger",
+      "name": "用工台账与仲裁证据包",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "labor-family",
+      "capabilities": [
+        "labor-family",
+        "litigation"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按员工汇总合同、考勤、工资和社保记录，导出带原始页码或行号的证据包",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Node.js、DeepSeek Harness 插件"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "按员工汇总合同、考勤、工资和社保记录，导出带原始页码或行号的证据包。",
+      "cautions": [
+        "导出件含员工个人信息，须控制访问并抽查同名归并和缺页"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/liuhange789/dsh-employment-ledger/tree/ba06fda6a92f70fcb22f9a75bd2f8a5a7d0326e0",
+          "https://github.com/liuhange789/dsh-employment-ledger/blob/ba06fda6a92f70fcb22f9a75bd2f8a5a7d0326e0/README.md",
+          "GitHub checks SUCCESS · https://github.com/liuhange789/dsh-employment-ledger/commit/ba06fda6a92f70fcb22f9a75bd2f8a5a7d0326e0/checks"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 13,
+          "code_files": 11,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "labor-family-personal"
+    },
+    {
+      "id": "liujunchao-nju/cn-legal-citation",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/liujunchao-nju/cn-legal-citation",
+      "name": "中文法学引注",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "legal-documents",
+      "capabilities": [
+        "legal-documents",
+        "legal-research"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按可配置的体例生成、检查和转换中文法学脚注",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python 或浏览器"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "按可配置的体例生成、检查和转换中文法学脚注。",
+      "cautions": [
+        "格式检查不验证文献真实性及引文页码"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/liujunchao-nju/cn-legal-citation/tree/3a8c09d6f0391c8a214283eea4ed8b1a0e392051",
+          "https://github.com/liujunchao-nju/cn-legal-citation/blob/3a8c09d6f0391c8a214283eea4ed8b1a0e392051/README.md",
+          "GitHub checks SUCCESS · https://github.com/liujunchao-nju/cn-legal-citation/commit/3a8c09d6f0391c8a214283eea4ed8b1a0e392051/checks",
+          "GitHub Release · https://github.com/liujunchao-nju/cn-legal-citation/releases/tag/v0.4.0"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 5,
+          "code_files": 24,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "contract-doc-ip"
+    },
+    {
+      "id": "liujunchao-nju/legal-writing-samples",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/liujunchao-nju/legal-writing-samples",
+      "name": "法律文书范文与装配",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "legal-documents",
+      "capabilities": [
+        "legal-documents"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按文种和诉讼立场装配文书大纲，检查要素和条号引用",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python 或浏览器"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "按文种和诉讼立场装配文书大纲，检查要素和条号引用。",
+      "cautions": [
+        "示例依据公开案例或脱敏材料改写，使用前须替换案情并回查条文"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/liujunchao-nju/legal-writing-samples/tree/85083267e748c0e87146e5f6faf75f1c592ae7ee",
+          "https://github.com/liujunchao-nju/legal-writing-samples/blob/85083267e748c0e87146e5f6faf75f1c592ae7ee/README.md",
+          "GitHub checks SUCCESS · https://github.com/liujunchao-nju/legal-writing-samples/commit/85083267e748c0e87146e5f6faf75f1c592ae7ee/checks",
+          "GitHub Release · https://github.com/liujunchao-nju/legal-writing-samples/releases/tag/v0.3.0"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 5,
+          "code_files": 16,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "contract-doc-ip"
+    },
+    {
+      "id": "liujunchao-nju/gutachten-cn",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/liujunchao-nju/gutachten-cn",
+      "name": "鉴定式案例分析",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按民事请求权、刑法及行政行为审查体系生成分析大纲并自检结构",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python、可选 MCP"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "按民事请求权、刑法及行政行为审查体系生成分析大纲并自检结构。",
+      "cautions": [
+        "结构完整仍可能遗漏事实争议和反方理由"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/liujunchao-nju/gutachten-cn/tree/21a3e73b275eb67f957b0d0f50dedc3dc9eb5083",
+          "https://github.com/liujunchao-nju/gutachten-cn/blob/21a3e73b275eb67f957b0d0f50dedc3dc9eb5083/README.md",
+          "GitHub checks SUCCESS · https://github.com/liujunchao-nju/gutachten-cn/commit/21a3e73b275eb67f957b0d0f50dedc3dc9eb5083/checks",
+          "GitHub Release · https://github.com/liujunchao-nju/gutachten-cn/releases/tag/v0.4.0"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 2,
+          "code_files": 12,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "criminal-admin-exec"
+    },
+    {
+      "id": "tanchangde/quarto-lawsuit-typst",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/tanchangde/quarto-lawsuit-typst",
+      "name": "民事诉讼文书排版",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "legal-documents",
+      "capabilities": [
+        "legal-documents",
+        "litigation"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "用统一的格式扩展将中国民事诉讼文书排成 PDF",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Quarto、Typst"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "用统一的格式扩展将中国民事诉讼文书排成 PDF。",
+      "cautions": [
+        "依赖本机字体和渲染工具，递交前检查签章位置及分页"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/tanchangde/quarto-lawsuit-typst/tree/c6f3445c0298477444ecc795abd4a70db77a2673",
+          "https://github.com/tanchangde/quarto-lawsuit-typst/blob/c6f3445c0298477444ecc795abd4a70db77a2673/README.md",
+          "GitHub checks SUCCESS · https://github.com/tanchangde/quarto-lawsuit-typst/commit/c6f3445c0298477444ecc795abd4a70db77a2673/checks"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 0,
+          "code_files": 0,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "contract-doc-ip"
+    },
+    {
+      "id": "Terry0918/enforcement-lawyer-advisory-suite",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/Terry0918/enforcement-lawyer-advisory-suite",
+      "name": "执行律师顾问套件",
+      "scope": "core",
+      "kind": "suite",
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按申请执行人和被执行人区分财产调查、控制处置、终本恢复与应对措施",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "兼容的 Agent 宿主"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "按申请执行人和被执行人区分财产调查、控制处置、终本恢复与应对措施。",
+      "cautions": [
+        "调查线索须通过合法渠道核实，执行状态及期限以个案材料为准"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/Terry0918/enforcement-lawyer-advisory-suite/tree/7f345e7739a15d7d6dbfbe158a42faa3f8d866cd",
+          "https://github.com/Terry0918/enforcement-lawyer-advisory-suite/blob/7f345e7739a15d7d6dbfbe158a42faa3f8d866cd/README.md",
+          "GitHub checks SUCCESS · https://github.com/Terry0918/enforcement-lawyer-advisory-suite/commit/7f345e7739a15d7d6dbfbe158a42faa3f8d866cd/checks"
+        ],
+        "signals": {
+          "skill_files": 7,
+          "test_files": 0,
+          "code_files": 0,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "criminal-admin-exec"
+    },
+    {
+      "id": "qwertyzhu/civil-code-handbook-open",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/qwertyzhu/civil-code-handbook-open",
+      "name": "民法典实务研习手册",
+      "scope": "core",
+      "kind": "app",
+      "primary_capability": "legal-research",
+      "capabilities": [
+        "legal-research",
+        "litigation"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "离线查阅民法典及配套文件，比较版本并辅助计算期间和利息",
+      "setup": {
+        "mode": "reference",
+        "difficulty": "ready",
+        "services": [
+          "浏览器、可选 Docker"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "离线查阅民法典及配套文件，比较版本并辅助计算期间和利息。",
+      "cautions": [
+        "优先使用单文件版或仅本机可访问的容器，直接启动服务可能监听所有网卡且允许空令牌"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/qwertyzhu/civil-code-handbook-open/tree/0c122b7ee191789a60e20d944b9aa61555426ec8",
+          "https://github.com/qwertyzhu/civil-code-handbook-open/blob/0c122b7ee191789a60e20d944b9aa61555426ec8/README.md",
+          "GitHub checks SUCCESS · https://github.com/qwertyzhu/civil-code-handbook-open/commit/0c122b7ee191789a60e20d944b9aa61555426ec8/checks",
+          "GitHub Release · https://github.com/qwertyzhu/civil-code-handbook-open/releases/tag/v1.0.4"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 12,
+          "code_files": 53,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "retrieval-mcp"
+    },
+    {
+      "id": "guoy0701/aml-list-screen",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/guoy0701/aml-list-screen",
+      "name": "反洗钱名单核查",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance"
+      ],
+      "jurisdictions": [
+        "prc",
+        "cross_border"
+      ],
+      "summary": "下载并比较联合国名单，在本机比对客户资料和交易记录，导出复核表",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python、联合国公开名单"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "下载并比较联合国名单，在本机比对客户资料和交易记录，导出复核表。",
+      "cautions": [
+        "其他适用名单须另行补齐，姓名相似时应核对身份信息"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/guoy0701/aml-list-screen/tree/a635f66739e727bdae34755ba951f160721f9a16",
+          "https://github.com/guoy0701/aml-list-screen/blob/a635f66739e727bdae34755ba951f160721f9a16/README.md"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 1,
+          "code_files": 2,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "data-compliance"
+    },
+    {
+      "id": "guoy0701/gold-aml-ledger",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/guoy0701/gold-aml-ledger",
+      "name": "贵金属反洗钱台账",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "离线汇总黄金回收现金交易，检查报送日期、留存期限和名单线索",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "离线汇总黄金回收现金交易，检查报送日期、留存期限和名单线索。",
+      "cautions": [
+        "工作日历要按年度更新，规则命中须结合原始交易记录复核"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/guoy0701/gold-aml-ledger/tree/7ca581a973b6be2492256abfded52e6297f2cfa3",
+          "https://github.com/guoy0701/gold-aml-ledger/blob/7ca581a973b6be2492256abfded52e6297f2cfa3/README.md"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 1,
+          "code_files": 2,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "data-compliance"
+    },
+    {
+      "id": "qwertyzhu/legal-writing-deai",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/qwertyzhu/legal-writing-deai",
+      "name": "中文法律文书润色",
+      "scope": "core",
+      "kind": "skill",
+      "primary_capability": "legal-documents",
+      "capabilities": [
+        "legal-documents"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "按文种核对敏感要素，在 Word 中保留原生修订和批注",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "本地脚本、可选模型 API"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "按文种核对敏感要素，在 Word 中保留原生修订和批注。",
+      "cautions": [
+        "网页调用外部模型会发送文本并在浏览器本地保存密钥，慎用共享设备"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/qwertyzhu/legal-writing-deai/tree/7f9890e2b04f5123a75d4cd4dc5782f76a4750df",
+          "https://github.com/qwertyzhu/legal-writing-deai/blob/7f9890e2b04f5123a75d4cd4dc5782f76a4750df/README.md",
+          "GitHub checks SUCCESS · https://github.com/qwertyzhu/legal-writing-deai/commit/7f9890e2b04f5123a75d4cd4dc5782f76a4750df/checks",
+          "GitHub Release · https://github.com/qwertyzhu/legal-writing-deai/releases/tag/v0.3.6"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 4,
+          "code_files": 10,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "contract-doc-ip"
+    },
+    {
+      "id": "Terry0918/DataPass",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/Terry0918/DataPass",
+      "name": "渡数 DataPass",
+      "scope": "core",
+      "kind": "app",
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance",
+        "cross-border-arbitration"
+      ],
+      "jurisdictions": [
+        "cross_border"
+      ],
+      "summary": "离线整理 GDPR 影响评估、角色划分、跨境传输和隐私政策工作稿",
+      "setup": {
+        "mode": "reference",
+        "difficulty": "ready",
+        "services": [
+          "浏览器"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "离线整理 GDPR 影响评估、角色划分、跨境传输和隐私政策工作稿。",
+      "cautions": [
+        "先确认实际数据流与适用法域，模板不能替代业务访谈"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/Terry0918/DataPass/tree/ef56a9131d93643b38e645a483dfbc20c1aa963b",
+          "https://github.com/Terry0918/DataPass/blob/ef56a9131d93643b38e645a483dfbc20c1aa963b/README.md",
+          "GitHub checks SUCCESS · https://github.com/Terry0918/DataPass/commit/ef56a9131d93643b38e645a483dfbc20c1aa963b/checks",
+          "GitHub Release · https://github.com/Terry0918/DataPass/releases/tag/v1.0.0"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 11,
+          "code_files": 46,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "data-compliance"
+    },
+    {
+      "id": "Tiger1136/laoyouju-ai",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/Tiger1136/laoyouju-ai",
+      "name": "劳有据",
+      "scope": "core",
+      "kind": "app",
+      "primary_capability": "labor-family",
+      "capabilities": [
+        "labor-family",
+        "legal-research"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "检索劳动争议案例及规范，按证据等级整理问答依据",
+      "setup": {
+        "mode": "install",
+        "difficulty": "technical",
+        "services": [
+          "本地资料库、问答需 DeepSeek 服务"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "检索劳动争议案例及规范，按证据等级整理问答依据。",
+      "cautions": [
+        "公开代码仅含基础资料，官网扩展功能另计。内容许可单列，联网提问先去除个人信息"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/Tiger1136/laoyouju-ai/tree/a40a4bace4f8735783336cfea0fbc1174a09dca9",
+          "https://github.com/Tiger1136/laoyouju-ai/blob/a40a4bace4f8735783336cfea0fbc1174a09dca9/README.md"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 15,
+          "code_files": 66,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "labor-family-personal"
+    },
+    {
+      "id": "moonqianqiu/ZhiBiao",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/moonqianqiu/ZhiBiao",
+      "name": "智标 ZhiBiao",
+      "scope": "core",
+      "kind": "app",
+      "primary_capability": "corporate-ma",
+      "capabilities": [
+        "corporate-ma",
+        "legal-documents"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "从招标文件定位评分与否决条款，逐章生成投标初稿、Word 文件和自查表",
+      "setup": {
+        "mode": "self_host",
+        "difficulty": "technical",
+        "services": [
+          "Python、PostgreSQL、LibreOffice、可选模型 API"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "从招标文件定位评分与否决条款，逐章生成投标初稿、Word 文件和自查表。",
+      "cautions": [
+        "扫描件须另做 OCR，使用外部模型时材料可能出站。检出仓库须支持 Git SHA-256"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/moonqianqiu/ZhiBiao/tree/1c13d3cf0d5e94764eeb7a3e14d237b5999194b6c423c67c229e8c918065375d",
+          "https://github.com/moonqianqiu/ZhiBiao/blob/1c13d3cf0d5e94764eeb7a3e14d237b5999194b6c423c67c229e8c918065375d/README.md",
+          "GitHub checks SUCCESS · https://github.com/moonqianqiu/ZhiBiao/commit/1c13d3cf0d5e94764eeb7a3e14d237b5999194b6c423c67c229e8c918065375d/checks",
+          "GitHub Release · https://github.com/moonqianqiu/ZhiBiao/releases/tag/v0.4.0"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 55,
+          "code_files": 217,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "corp-finance-ma-dd"
+    },
+    {
+      "id": "Sensitiveh/legal-extraction-evals",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/Sensitiveh/legal-extraction-evals",
+      "name": "裁判文书字段抽取评测",
+      "scope": "support",
+      "kind": "tool",
+      "primary_capability": "datasets-models",
+      "capabilities": [
+        "datasets-models",
+        "litigation"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "用合成民事判决检验字段结构、原文定位和两次抽取结果的差异",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python、按需配置模型"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "用合成民事判决检验字段结构、原文定位和两次抽取结果的差异。",
+      "cautions": [
+        "合成样本不能代表真实判决，字段能定位也不保证法律含义正确"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/Sensitiveh/legal-extraction-evals/tree/bc6a50261e022b9e3facb63df0d41a66df887119",
+          "https://github.com/Sensitiveh/legal-extraction-evals/blob/bc6a50261e022b9e3facb63df0d41a66df887119/README.md",
+          "GitHub checks SUCCESS · https://github.com/Sensitiveh/legal-extraction-evals/commit/bc6a50261e022b9e3facb63df0d41a66df887119/checks",
+          "GitHub Release · https://github.com/Sensitiveh/legal-extraction-evals/releases/tag/v0.3.0"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 10,
+          "code_files": 23,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "dataset-infra"
+    },
+    {
+      "id": "PerryLink/dsh-evidence-check",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/PerryLink/dsh-evidence-check",
+      "name": "证据清单核对",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "litigation",
+      "capabilities": [
+        "litigation"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "只读检查结构化证据清单中的待证事实、来源、日期、编号和缺项",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "DeepSeek Harness"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "只读检查结构化证据清单中的待证事实、来源、日期、编号和缺项。",
+      "cautions": [
+        "部分规则需配置才执行，跳过项和警告须单独处理。未验证证据真实性"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/PerryLink/dsh-evidence-check/tree/a64d5b701f9e24293ce3cdea7dfd3b626e3c5d0e",
+          "https://github.com/PerryLink/dsh-evidence-check/blob/a64d5b701f9e24293ce3cdea7dfd3b626e3c5d0e/README.md",
+          "GitHub checks SUCCESS · https://github.com/PerryLink/dsh-evidence-check/commit/a64d5b701f9e24293ce3cdea7dfd3b626e3c5d0e/checks",
+          "GitHub Release · https://github.com/PerryLink/dsh-evidence-check/releases/tag/v0.2.24"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 25,
+          "code_files": 55,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "criminal-admin-exec"
+    },
+    {
+      "id": "arcstanx-dot/tenderguard-cn",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/arcstanx-dot/tenderguard-cn",
+      "name": "TenderGuard 招投标核对",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "corporate-ma",
+      "capabilities": [
+        "corporate-ma",
+        "legal-documents"
+      ],
+      "jurisdictions": [
+        "prc"
+      ],
+      "summary": "对照招标、答疑和多标段投标文件，检查编号、金额、工期及人员是否一致",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python 3.10+、可选 Agent"
+        ]
+      },
+      "data_path": "local",
+      "recommendation": "indexed",
+      "selection_reason": "对照招标、答疑和多标段投标文件，检查编号、金额、工期及人员是否一致。",
+      "cautions": [
+        "不含扫描件 OCR，机械比对无法验证资质。外围 Agent 可能外发片段"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/arcstanx-dot/tenderguard-cn/tree/af50082b51c4b79b979ec2ae39ab0c6eba52be8b",
+          "https://github.com/arcstanx-dot/tenderguard-cn/blob/af50082b51c4b79b979ec2ae39ab0c6eba52be8b/README.md",
+          "GitHub checks SUCCESS · https://github.com/arcstanx-dot/tenderguard-cn/commit/af50082b51c4b79b979ec2ae39ab0c6eba52be8b/checks",
+          "GitHub Release · https://github.com/arcstanx-dot/tenderguard-cn/releases/tag/v0.4.2"
+        ],
+        "signals": {
+          "skill_files": 1,
+          "test_files": 20,
+          "code_files": 34,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "corp-finance-ma-dd"
+    },
+    {
+      "id": "WJY0319/ai-privacy-auditor",
+      "aliases": [],
+      "source": "github",
+      "url": "https://github.com/WJY0319/ai-privacy-auditor",
+      "name": "隐私政策核查",
+      "scope": "core",
+      "kind": "tool",
+      "primary_capability": "data-compliance",
+      "capabilities": [
+        "data-compliance",
+        "cross-border-arbitration"
+      ],
+      "jurisdictions": [
+        "prc",
+        "cross_border"
+      ],
+      "summary": "把隐私政策原文与浏览器跨站请求、Cookie 元数据对照，可离线复查差异",
+      "setup": {
+        "mode": "cli",
+        "difficulty": "technical",
+        "services": [
+          "Python、网页检查需 Chrome"
+        ]
+      },
+      "data_path": "mixed",
+      "recommendation": "indexed",
+      "selection_reason": "把隐私政策原文与浏览器跨站请求、Cookie 元数据对照，可离线复查差异。",
+      "cautions": [
+        "真实访问会执行网页脚本，保存的正文为明文。一次访问不能说明全部后台处理"
+      ],
+      "relationships": [],
+      "source_grade": "verified",
+      "review": {
+        "depth": "repo_read",
+        "reviewed_at": "2026-12-18",
+        "evidence": [
+          "核对 GitHub 仓库元数据、README.md 与文件树。",
+          "https://github.com/WJY0319/ai-privacy-auditor/tree/8b92e4fb534f3a0ea9eb61e6aa54243b4ee26e98",
+          "https://github.com/WJY0319/ai-privacy-auditor/blob/8b92e4fb534f3a0ea9eb61e6aa54243b4ee26e98/README.md",
+          "GitHub checks SUCCESS · https://github.com/WJY0319/ai-privacy-auditor/commit/8b92e4fb534f3a0ea9eb61e6aa54243b4ee26e98/checks",
+          "GitHub Release · https://github.com/WJY0319/ai-privacy-auditor/releases/tag/v2.4.0"
+        ],
+        "signals": {
+          "skill_files": 0,
+          "test_files": 18,
+          "code_files": 52,
+          "tree_truncated": false
+        }
+      },
+      "legacy_category": "data-compliance"
     }
   ]
 }
